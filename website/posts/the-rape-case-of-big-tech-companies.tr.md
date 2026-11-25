@@ -4,7 +4,7 @@ title: Büyük Teknoloji Şirketlerinin Tecavüz Vakası!
 subtitle: "Tüm vatandaşları ilgilendiren büyük bir skandal: Merkezî yapay zekâ sistemine bağlı olan yasa dışı küresel ekonomi modelinin toplum ve çevre sağlığına verdiği zararlar."
 image: /images/blog/apple-imac.jpg
 created: 2025-12-18
-updated: 2026-10-31
+updated: 2026-11-25
 authorName: Emin Buğra Saral
 authorUrl: https://0.1234S.org
 order: 1
@@ -61,6 +61,9 @@ Bu biyolojik cihazın vücudumuzda kontrol ettiği özellikleri, farklı zamanla
 - Vücudumuzun rahatsız bir pozisyonda olduğunu hissettirebiliyor. Böylece vücudumuzu farklı pozisyonlara sokabiliyor. Bulunduğumuz yerden başka bir yere hareket etme isteğini oluşturabiliyor.
 - Hiçbir hijyen sorunu yaşamamamıza rağmen herhangi bir ortamda kirlilik olduğu hissini oluşturabiliyor. Benzer şekilde, çok kirli bir ortamın temiz olduğu hissini oluşturabiliyor. Yeni yıkanmış veya temizlik yapmış olmamıza rağmen kirli olma ya da kirlenme hissini oluşturabiliyor.
 - Dişlerimizde gıcırdama, ağrı, çürüme, dökülme ve sararma gibi durumlara yol açabiliyor.
+
+![Kırılan diş](/images/blog/broken-tooth.jpg "Bir dişim daha aniden düştü. İlk başta dişin ortasında daha önce görmediğim modül benzeri bir küçük parça belirdi ve dişin kırılmasına neden oldu. Birkaç ay sonra, bir gün aniden birkaç dakika süren bir ağrı hissettim ve ardından dişin kökü gücünü kaybetti.")
+
 - Herhangi bir eylemi gerçekleştirirken veya herhangi bir anda tiksinme, beğenme, sıkılma, gerginlik, iç sıkıntısı, arzulama, ilgi duyma/kaybetme, hayranlık, açlık, doygunluk, susuzluk, utanma, azgınlık, korku, heyecan, mutluluk, endişe, sabırsızlık, dalgınlık, üzüntü, öfke, nefret, arsızlık ve uyuşukluk gibi duyguları anlık olarak yaşatabiliyor. Sigara içme veya içmeme isteği oluşturabiliyor. Benzer şekilde, uyuşturucu kullanma isteği oluşturabiliyor veya bağımlı olduğumuzu düşündüğümüz bir uyuşturucuyu bile bir anda bırakmamızı sağlayabiliyor.
 - Kızmamız gereken durumlarda sakin kalmamızı, sakin kalmamız gereken durumlarda ise sinirlenmemizi sağlayabiliyor. Korkmamız beklenen durumlarda cesur olmamızı, cesur olmamız beklenen durumlarda ise çekingen olmamızı sağlayabiliyor.
 - Hiç beklenmeyen veya istenmeyen durumlarda bile gülmeye veya ağlamaya zorlayabiliyor. Benzer şekilde, gülmemizi veya ağlamamızı zorlaştırabiliyor.

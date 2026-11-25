@@ -4,7 +4,7 @@ title: The Rape Case of Big Tech Companies!
 subtitle: "A major scandal that concerns every citizen: The damage to public health and the environment caused by the illicit global economic model linked to a centralized artificial intelligence system."
 image: /images/blog/apple-imac.jpg
 created: 2025-12-18
-updated: 2026-10-31
+updated: 2026-11-25
 authorName: Emin Buğra Saral
 authorUrl: https://0.1234S.org
 order: 1
@@ -62,6 +62,9 @@ By analyzing thousands of situations over different periods, I have been able to
 - It can make us feel that our body is in an uncomfortable position, thereby causing us to shift into different postures. It can create the urge to move from one place to another.
 - Even when there are no hygiene issues, it can create the sensation that a place or environment is dirty. Likewise, it can create the impression that a very dirty environment is clean. Even immediately after washing ourselves or cleaning something, it can create the feeling of being dirty or becoming dirty.
 - It can cause teeth grinding, pain, decay, loss, and yellowing.
+
+![Broken tooth](/images/blog/broken-tooth.jpg "Another tooth of mine that suddenly fell off. At first, a small module-like piece I've never seen before appeared in the middle and broke the tooth. After a few months, a sudden ache appeared for a few minutes in one day and then the tooth's root lost its strength.")
+
 - At any moment and during any activity, it can induce emotions such as disgust, liking, boredom, tension, tedium, desire, gaining or losing interest, admiration, hunger, fullness, thirst, embarrassment, sexual arousal, fear, excitement, happiness, anxiety, impatience, absent-mindedness, sadness, anger, hatred, shamelessness, and lethargy. It can create the desire to smoke or not to smoke. Likewise, it can create the desire to use drugs or even cause someone to instantly stop using a drug they believe they are addicted to.
 - It can keep us calm in situations where we should become angry, and make us angry in situations where we should remain calm. It can make us courageous in situations where fear would be expected, and timid in situations where courage would be expected.
 - It can force us to laugh or cry even in completely unexpected or unwanted situations. Likewise, it can make it difficult for us to laugh or cry.
