@@ -28,18 +28,21 @@ const pageContent = {
       example: {
         href: t({
           en: '/files/Applications/MIT-Solve-2027-Global_Economic_Prosperity_Challenge.pdf',
-          tr: '/files/Applications/MIT-Solve-2027-Global_Economic_Prosperity_Challenge_translation_TR.pdf',
+          tr: '/files/Applications/BiGG4Future-76351-nolu-1512-Teknogirisim-Sermayesi-Destegi-Programi-(BiGG).pdf',
         }),
         text: t({
           en: 'Read our solution sent to MIT Solve Challenge.',
-          tr: "MIT Solve Yarışması'na gönderdiğimiz çözümü okuyun. (Çeviri)",
+          tr: "TÜBİTAK BiGG 2027-1 Programı'na gönderdiğimiz başvuruyu okuyun.",
         }),
         source: {
           label: t({
             en: 'MIT Solve 2027 Challenge',
-            tr: 'MIT Solve 2027 Yarışması (İng.)',
+            tr: 'TÜBİTAK BiGG 2027-1 Programı',
           }),
-          href: 'https://solve.mit.edu/challenges/2027-global-economic-prosperity-challenge',
+          href: t({
+            en: 'https://solve.mit.edu/challenges/2027-global-economic-prosperity-challenge',
+            tr: 'https://bigg4future.com/',
+          }),
         },
       },
     },
