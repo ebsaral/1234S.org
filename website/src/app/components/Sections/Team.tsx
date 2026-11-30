@@ -5,7 +5,6 @@ import { useIntlayer } from 'next-intlayer';
 import Link from 'next/link';
 import CustomFlower from '../Custom/CustomFlower';
 import TeamMember from '../TeamMember';
-import VideoModalPlayer from '../Custom/VideoModalPlayer';
 import { FcReading } from 'react-icons/fc';
 import { HiOutlineExternalLink } from 'react-icons/hi';
 
@@ -68,18 +67,10 @@ const Team = () => {
 
         <Link
           href={content.cofounder.href.value}
-          className='relative z-10 inline-flex items-center justify-center rounded-full bg-white px-7 py-3 text-lg font-semibold text-blue-950 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:bg-purple-100 hover:shadow-xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-white/50 active:translate-y-0 active:scale-95 w-fit mt-6'
+          className='relative z-10 inline-flex items-center justify-center rounded-full bg-white px-7 py-3 text-lg font-semibold text-blue-950 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:bg-purple-100 hover:shadow-xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-white/50 active:translate-y-0 active:scale-95 w-fit mt-6 mb-16'
         >
           <div className='max-w-4xl mx-auto text-center'>{content.cofounder.label}</div>
         </Link>
-      </div>
-
-      <div className='mt-8'>
-        <VideoModalPlayer
-          videoSrc='https://youtube.com/shorts/-lVOTM2TiFE'
-          title='YouTube Video'
-          thumbnailSrc='/images/ebs-video-thumbnail-ai.png'
-        />
       </div>
 
       <div className='sea -mt-24 z-0'>
