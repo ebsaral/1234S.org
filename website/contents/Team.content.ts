@@ -37,7 +37,7 @@ const pageContent = {
         source: {
           label: t({
             en: 'MIT Solve 2027 Challenge',
-            tr: 'TÜBİTAK BiGG 2027-1 Programı',
+            tr: 'BiGG4FUTURE Konsorsiyumu',
           }),
           href: t({
             en: 'https://solve.mit.edu/challenges/2027-global-economic-prosperity-challenge',
