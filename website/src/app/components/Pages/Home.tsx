@@ -55,7 +55,6 @@ const Home = () => {
           <Story />
           <Research />
           <Project />
-
           <Action />
         </div>
         <Testimonials />

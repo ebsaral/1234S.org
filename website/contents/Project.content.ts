@@ -63,8 +63,8 @@ const pageContent = {
     ],
     message: {
       title: t({
-        en: 'Justice in Nature is in constant motion!  \n**What are we waiting for?**',
-        tr: 'Doğadaki Adalet sürekli hareket halinde!  \n**Neyi bekliyoruz?**',
+        en: '**Justice in Nature is in constant motion!**',
+        tr: '**Doğadaki Adalet sürekli hareket halinde!**',
       }),
       description: t({
         en: 'Better health. More luck. Countless opportunities.',
