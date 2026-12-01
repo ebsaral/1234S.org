@@ -16,6 +16,8 @@ interface NavigationContent {
   home: Link;
   philosophy: Link;
   blog: Link;
+  mission: Link;
+  action: Link;
   intro: SubLink;
   wholeness: SubLink;
   justice: SubLink;
@@ -57,6 +59,18 @@ const pageContent = {
       text: t({
         en: 'Our Story',
         tr: 'Hikâyemiz',
+      }),
+    },
+    mission: {
+      text: t({
+        en: 'Our Mission',
+        tr: 'Misyonumuz',
+      }),
+    },
+    action: {
+      text: t({
+        en: 'Action Plan!',
+        tr: 'Eylem Planımız!',
       }),
     },
     intro: {
