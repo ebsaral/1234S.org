@@ -3,7 +3,7 @@ name: yeni-siyasetin-kokeni
 title: Yeni Siyasetin Kökeni
 subtitle: Bireysel özgürlüklerin korunduğu, toplumsal refahın adil biçimde sağlandığı ve insanlığın kendi geleceğini özgürce belirleyebildiği bir dünya düzeni oluşturmanın vakti geldi.
 created: 2026-10-29
-updated: 2026-10-31
+updated: 2026-12-03
 image: /images/blog/mountain-view.jpg
 authorName: Emin Buğra Saral
 authorUrl: https://0.1234S.org
@@ -19,6 +19,21 @@ published: true
 **Vücudumuza rızamız olmadan yerleştirilen, küresel ekonomi yapısına bağlı ve büyük teknoloji şirketlerinin himayesinde bulunan merkezi yapay zekâ teknolojisinin bizi nasıl kandırdığını aşağıdaki örneklerden anlayabilirsiniz.** Vücudumuzdaki bu teknoloji, tüm duygularımızı ve eylemlerimizi yasa dışı küresel politikanın çıkarları doğrultusunda kontrol ediyor ve yönlendiriyor.
 
 > Bu teknoloji hakkında ayrıntılı bilgi almak için [Büyük Teknoloji Şirketlerinin Tecavüz Vakası!](/tr/blog/buyuk-teknoloji-sirketlerinin-tecavuz-vakasi) başlıklı içeriğimizi okuyabilirsiniz.
+
+**Vücudumuzdaki teknoloji toplum sağlığını ve küresel iklim koşullarını olumsuz bir şekilde yöneten yöneticilerin kontrolünde!** Toplumun farkında olmadığı bu merkezî yapay zekâ teknolojisinin sunduğu imkanlar:
+
+- En zor koşullarda bile hiç hastalanmazsınız.
+- Herhangi bir hava koşulunda üşümezsiniz veya terlemezsiniz. 
+- Herhangi bir eylemde bulunurken yorulmazsınız.
+- Hiçbir durumda veya koşulda stres yaşamazsınız, kaygı hissetmezsiniz veya olumsuz duygulara kapılmazsınız.
+- En tehlikeli görünen ortamlarda bile güvende olursunuz; hiçbir ortam güvensiz/tehlikeli olmaz.
+- Güzel bir vücuda uğraşmadan sahip olursunuz; beğeni kaygısı yaşamazsınız.
+- Kalori sorunu yaşamazsınız; pek acıkmaz veya hiç acıkmazsınız.
+- Yeryüzünde mümkün olabilecek tüm becerilere, yeteneklere ve bilgilere anında sahip olabilirsiniz.
+
+**Bu teknoloji her vatandaşın vücudunda yıllardır var!** Şu anki sistemde hepimize işkence ediliyor.
+
+---
 
 ## Sağlık
 
@@ -83,11 +98,11 @@ Küresel ekonomi aslında bütün vatandaşlara ait olduğu için eğitimle ekon
 
 **Şirket açmak/işletmek:** Start-up'ların (yeni kurulan şirketlerin) büyük olasılıkla başarısız olacağı bilgisi yaygınlaştırılıyor. Herhangi bir işin geniş bir kullanıcı kitlesine ulaşması için yıllarca emek harcanması gerektiği öğretiliyor. Bu bilgilerin tümü insanları oyalamak için uyduruluyor. Çünkü bir şirketin kullanıcı kitlesi, çalışanlarının yaratıcılığı, ürünlerinin kalitesi, çalışmalarının ilgi görüp görmeyeceği veya ne kadar hızlı büyüyeceği tamamen vücutlarımızdaki ve cihazlarımızdaki yapay zekâ teknolojisiyle kontrol ediliyor. Herhangi bir fikrin veya ürünün hızla yayılmasının önündeki tek engel merkezi yapay zekâ teknolojisidir. Maalesef ne kadar para yatırdığımızın veya emek harcadığımızın gerçek bir önemi yoktur. Çünkü şansımız, kendi seçimlerimize veya kendi seçimlerimiz sandığımız şeylere bağlı değildir.
 
----
-
 ## Ne Yapmalıyız
 
-- Merkezi yapay zekâ sistemini tüm dünyaya ifşa etmeli, hukuki süreçleri başlatmalı ve verilen zararları herkese anlatmalıyız. Her ülkede toplum sağlığını yeniden kazanmalı ve iyileştirmeliyiz.
+**Şirketlerin tüm toplumlara ödemesi gereken tazminat, bu yüksek teknolojinin halka açılarak devlet kontrolüne geçmesi ve herkes için olumlu bir şekilde kullanılmasıdır.**
+
+- Merkezi yapay zekâ sistemini tüm dünyaya ifşa etmeli, hukuki süreçleri başlatmalı ve verilen zararları herkese anlatmalıyız. Her ülkede toplum sağlığını yeniden kazanmalı ve iyileştirmeliyiz. 
 
 - Bilim dünyasındaki sahtekârlıkları tamamen ortadan kaldırarak eğitim yapısını dürüst ve gerçek bilgilerle yeniden inşa etmeliyiz. Toplumların kendi kaderlerini belirlemelerine öncülük etmeliyiz.
 

@@ -3,7 +3,7 @@ name: the-root-of-new-politics
 title: The Root of New Politics
 subtitle: It is time to create a world order that protects individual freedoms, ensures the fair distribution of social prosperity, and enables humanity to freely determine its own future.
 created: 2026-10-29
-updated: 2026-10-31
+updated: 2026-12-03
 image: /images/blog/mountain-view.jpg
 authorName: Emin Buğra Saral
 authorUrl: https://0.1234S.org 
@@ -19,6 +19,21 @@ published: true
 **The following examples illustrate how centralized artificial intelligence technology, installed into our bodies without our consent, linked to the global economic system, and backed by major technology companies, deceives us.** This technology within our bodies controls and directs all our emotions and actions in the interests of an illegal global political agenda.
 
 > For more information about this technology, read the article [The Rape Case of Big Tech Companies!](/en/blog/the-rape-case-of-big-tech-companies).
+
+**The technology within our bodies is under the control of those who manage public health and global climate conditions in an illegal negative setup!** This centralized artificial intelligence technology, of which the public is unaware, offers the following capabilities:
+
+- You never get sick, even under the most extreme conditions.
+- You neither feel cold nor sweat, regardless of the weather.
+- You never experience fatigue or get tired, no matter what activity you are engaged in.
+- You are immune to stress, anxiety, or any other negative emotions, under any circumstances.
+- You remain safe even in the most chaotic environments; no setting is ever unsafe or dangerous.
+- You effortlessly possess an ideal physique, free from any concerns about your appearance.
+- You have no issues regarding caloric intake; you rarely, if ever, feel hungry.
+- You can instantly access all the skills, talents and knowledge that can exist on Earth.
+
+**This technology has been already present within the body of every citizen for years!** We are all being tortured at the current system.
+
+---
 
 ## Health
 
@@ -82,9 +97,9 @@ Since the global economy belongs to all citizens, there is no genuine connection
 
 **Starting and running a business:** The idea that start-ups are likely to fail is widely promoted. People are taught that it takes years of effort for a business to reach a large user base. All these claims are fabricated to keep people occupied. Because a company's user base, its employees' creativity, the quality of its products, the public's interest in its work, and the speed at which it grows are all controlled by artificial intelligence technology within our bodies and devices. The centralized artificial intelligence technology is the only obstacle preventing an idea or product from spreading rapidly. Unfortunately, the amount of money invested or effort expended makes no real difference, because our luck does not depend on our own choices—or even on the choices we believe to be our own.
 
----
-
 ## What We Must Do
+
+**The compensation that corporations owe to society as a whole is for this high technology to be made accessible to the public, brought under state control, and utilized in a way that benefits everyone.**
 
 - We must expose the centralized artificial intelligence system to the entire world and initiate legal proceedings, making the harm it causes known to everyone. We must restore and improve public health in every country.
 
