@@ -31,6 +31,7 @@ export interface TeamMember {
 
 export interface TeamContent {
   title: string;
+  subtitle: string;
   cofounder: {
     label: string;
     href: string;

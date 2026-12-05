@@ -8,6 +8,10 @@ const pageContent = {
       en: 'Our Team',
       tr: 'Ekibimiz',
     }),
+    subtitle: t({
+      en: 'The best investment is the one made in humanity.',
+      tr: 'En iyi yatırım insanlığa yapılan yatırımdır.',
+    }),
     cofounder: {
       label: t({
         en: 'Become our co-founder!',

@@ -5,6 +5,7 @@ import { useIntlayer } from 'next-intlayer';
 import Link from 'next/link';
 import CustomFlower from '../Custom/CustomFlower';
 import TeamMember from '../TeamMember';
+import { MarkdownRenderer } from 'react-intlayer/markdown';
 import { FcReading } from 'react-icons/fc';
 import { HiOutlineExternalLink } from 'react-icons/hi';
 
@@ -25,6 +26,9 @@ const Team = () => {
           <h2 className={`text-3xl sm:text-5xl lg:text-6xl font-bold text-gray-900  leading-tight overflow-ellipsis`}>
             {content.title}
           </h2>
+        </div>
+        <div className='max-w-5xl mx-auto mt-[-16] mb-12 text-center flex flex-col lg:flex-row items-center justify-center gap-6 text-xl sm:text-3xl lg:text-3xl text-gray-900 font-semibold'>
+          <MarkdownRenderer>{content.subtitle.value}</MarkdownRenderer>
         </div>
       </div>
 
