@@ -3,7 +3,7 @@ name: the-root-of-new-politics
 title: The Root of New Politics
 subtitle: It is time to create a world order that protects individual freedoms, ensures the fair distribution of social prosperity, and enables humanity to freely determine its own future.
 created: 2026-10-29
-updated: 2026-12-03
+updated: 2026-12-06
 image: /images/blog/mountain-view.jpg
 authorName: Emin Buğra Saral
 authorUrl: https://0.1234S.org 
@@ -20,18 +20,19 @@ published: true
 
 > For more information about this technology, read the article [The Rape Case of Big Tech Companies!](/en/blog/the-rape-case-of-big-tech-companies).
 
-**The technology within our bodies is under the control of those who manage public health and global climate conditions in an illegal negative setup!** This centralized artificial intelligence technology, of which the public is unaware, offers the following capabilities:
+**The technology within our bodies is under the control of those who manage public health and global climate conditions in an illegal negative setup!** The wealthiest people in the world live with consciousnesses and bodies that are connected to this technology too. This centralized artificial intelligence technology, of which the public is unaware yet, offers the following capabilities:
 
-- You never get sick, even under the most extreme conditions.
-- You neither feel cold nor sweat, regardless of the weather.
-- You never experience fatigue or get tired, no matter what activity you are engaged in.
-- You are immune to stress, anxiety, or any other negative emotions, under any circumstances.
-- You remain safe even in the most chaotic environments; no setting is ever unsafe or dangerous.
-- You effortlessly possess an ideal physique, free from any concerns about your appearance.
-- You have no issues regarding caloric intake; you rarely, if ever, feel hungry.
-- You can instantly access all the skills, talents and knowledge that can exist on Earth.
+- We never get sick, even under the most extreme conditions.
+- We neither feel cold nor sweat, regardless of the weather.
+- We never experience fatigue or get tired, no matter what activity we are engaged in.
+- We never experience stress, anxiety, or any negative emotions, under any circumstances or conditions.
+- We remain safe even in the most seemingly dangerous environments; no environment is ever unsafe or hazardous.
+- We effortlessly possess an ideal physique, free from any concerns about your appearance.
+- We face no issues concerning calories; we rarely, if ever, feel hungry.
+- We can instantly acquire any skill, talent, or knowledge that can possibly exist on Earth.
+- Bad weather conditions do not occur, or get created, and we don't struggle with natural disasters.
 
-**This technology has been already present within the body of every citizen for years!** We are all being tortured at the current system.
+**This technology has been already present within the body of every citizen for years!** We are all being tortured at the current system. If the technology that enslaves the people can be made accessible to everyone, then, by necessity, everyone will become equal and free. Because everyone will gain the right to access the full potential and health of their own body.
 
 ---
 

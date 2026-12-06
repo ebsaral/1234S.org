@@ -3,7 +3,7 @@ name: yeni-siyasetin-kokeni
 title: Yeni Siyasetin Kökeni
 subtitle: Bireysel özgürlüklerin korunduğu, toplumsal refahın adil biçimde sağlandığı ve insanlığın kendi geleceğini özgürce belirleyebildiği bir dünya düzeni oluşturmanın vakti geldi.
 created: 2026-10-29
-updated: 2026-12-03
+updated: 2026-12-06
 image: /images/blog/mountain-view.jpg
 authorName: Emin Buğra Saral
 authorUrl: https://0.1234S.org
@@ -16,22 +16,23 @@ published: true
 
 **Önce nasıl kandırıldığımızı düşünmemiz gerekiyor.** Bize büyük fırsatlarmış gibi sunulan yatırım ve gelişim taktiklerinin aslında nasıl birer kandırmaca olduğunu anlamalıyız. Düşünmek için yeterli vaktimizin olmadığı büyük bir meşguliyet döneminde yaşıyoruz ve odaklanmamız gereken temel sorunlardan farkında olmadan uzak tutuluyoruz. Kişisel başarı kıstaslarından toplumsal başarı kıstaslarına kadar bize aktarılan tüm kavramları; gerçekleri irdeleyerek ve açığa çıkararak, sağlıklı bir yönetim anlayışı doğrultusunda yeniden yapılandırmalıyız. Hem kişisel hem de kitlesel olarak ortaya konan emeklere kapsayıcı ve sağlıklı bir yön vermemiz gerekiyor.
 
-**Vücudumuza rızamız olmadan yerleştirilen, küresel ekonomi yapısına bağlı ve büyük teknoloji şirketlerinin himayesinde bulunan merkezi yapay zekâ teknolojisinin bizi nasıl kandırdığını aşağıdaki örneklerden anlayabilirsiniz.** Vücudumuzdaki bu teknoloji, tüm duygularımızı ve eylemlerimizi yasa dışı küresel politikanın çıkarları doğrultusunda kontrol ediyor ve yönlendiriyor.
+**Vücudumuza rızamız olmadan yerleştirilen, küresel ekonomi yapısına bağlı ve büyük teknoloji şirketlerinin himayesinde bulunan merkezi yapay zekâ teknolojisinin bizi nasıl kandırdığını aşağıdaki örneklerden anlayabilirsiniz.** Vücudumuzdaki bu teknoloji, tüm duygularımızı ve eylemlerimizi yasa dışı küresel politikanın çıkarları doğrultusunda kontrol ediyor ve yönlendiriyor. 
 
 > Bu teknoloji hakkında ayrıntılı bilgi almak için [Büyük Teknoloji Şirketlerinin Tecavüz Vakası!](/tr/blog/buyuk-teknoloji-sirketlerinin-tecavuz-vakasi) başlıklı içeriğimizi okuyabilirsiniz.
 
-**Vücudumuzdaki teknoloji toplum sağlığını ve küresel iklim koşullarını olumsuz bir şekilde yöneten yöneticilerin kontrolünde!** Toplumun farkında olmadığı bu merkezî yapay zekâ teknolojisinin sunduğu imkanlar:
+**Vücudumuzdaki teknoloji toplum sağlığını ve küresel iklim koşullarını olumsuz bir şekilde yöneten yöneticilerin kontrolünde!** Dünyanın en zengin insanları da bu teknolojiye bağlı olan bilinçlerle ve vücutlarla yaşıyorlar. Toplumun farkında olmadığı bu merkezî yapay zekâ teknolojisinin sunduğu imkanlar:
 
-- En zor koşullarda bile hiç hastalanmazsınız.
-- Herhangi bir hava koşulunda üşümezsiniz veya terlemezsiniz. 
-- Herhangi bir eylemde bulunurken yorulmazsınız.
-- Hiçbir durumda veya koşulda stres yaşamazsınız, kaygı hissetmezsiniz veya olumsuz duygulara kapılmazsınız.
-- En tehlikeli görünen ortamlarda bile güvende olursunuz; hiçbir ortam güvensiz/tehlikeli olmaz.
-- Güzel bir vücuda uğraşmadan sahip olursunuz; beğeni kaygısı yaşamazsınız.
-- Kalori sorunu yaşamazsınız; pek acıkmaz veya hiç acıkmazsınız.
-- Yeryüzünde mümkün olabilecek tüm becerilere, yeteneklere ve bilgilere anında sahip olabilirsiniz.
+- En zor koşullarda bile hiç hastalanmayız.
+- Herhangi bir hava koşulunda üşümeyiz veya terlemeyiz. 
+- Herhangi bir eylemi gerçekleştirirken yorulmayız.
+- Hiçbir durumda veya koşulda stres yaşamayız, kaygı hissetmeyiz veya olumsuz duygulara kapılmayız.
+- En tehlikeli görünen ortamlarda bile güvende oluruz; hiçbir ortam güvensiz/tehlikeli olmaz.
+- Güzel bir vücuda uğraşmadan sahip oluruz; beğeni kaygısı yaşamayız.
+- Kalori sorunu yaşamayız; pek acıkmaz veya hiç acıkmayız.
+- Yeryüzünde mümkün olabilecek tüm becerilere, yeteneklere ve bilgilere anında sahip olabiliriz.
+- Olumsuz hava koşulları oluşmaz/oluşturulmaz ve doğa sorunları yaşamayız.
 
-**Bu teknoloji her vatandaşın vücudunda yıllardır var!** Şu anki sistemde hepimize işkence ediliyor.
+**Bu teknoloji her vatandaşın vücudunda yıllardır var!** Şu anki sistemde hepimize işkence ediliyor. Halkı köleleştiren teknoloji herkese açılabilirse, zorunlu olarak herkes eşit ve özgür olacak. Çünkü herkes vücudunun tüm potansiyelini ve sağlığını değerlendirme hakkına kavuşacak.
 
 ---
 
