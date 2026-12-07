@@ -55,6 +55,10 @@ const pageContent = {
       en: '= (equals) , ≈ (approximately equals)',
       tr: '= (eşittir) , ≈ (yaklaşık olarak eşittir)',
     }),
+    theGod: t({
+      en: 'The God is always here: The probability of being able to expose [the crimes of big tech companies](/en/blog/the-rape-case-of-big-tech-companies) to the public was one in billions!',
+      tr: 'Tanrı her zaman burada: [Büyük teknoloji şirketlerinin suçlarını](/tr/blog/buyuk-teknoloji-sirketlerinin-tecavuz-vakasi) halka ifşa etme olasılığı milyarda birdi!',
+    }),
     visit: t({
       en: 'Learn Logical Spirituality',
       tr: "Mantıksal Maneviyat'ı Öğrenin",
