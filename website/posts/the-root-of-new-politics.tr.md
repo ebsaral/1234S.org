@@ -3,7 +3,7 @@ name: yeni-siyasetin-kokeni
 title: Yeni Siyasetin Kökeni
 subtitle: Bireysel özgürlüklerin korunduğu, toplumsal refahın adil biçimde sağlandığı ve insanlığın kendi geleceğini özgürce belirleyebildiği bir dünya düzeni oluşturmanın vakti geldi.
 created: 2026-10-29
-updated: 2026-12-06
+updated: 2026-12-08
 image: /images/blog/mountain-view.jpg
 authorName: Emin Buğra Saral
 authorUrl: https://0.1234S.org
@@ -12,7 +12,7 @@ published: true
 ---
 ![Yeni Siyasetin Kökeni](/images/blog/mountain-view.jpg "Sümela Manastırı'nın önündeki bir kaya fidanının manzarası.")
 
-**Hepimizin zoraki olarak paylaştığı bu yasa dışı küresel ekonomi yapısı içinde, tekrarlayan sorunlara benzer şekillerde vakit harcıyoruz.** Hislerimiz ve eylemlerimiz kontrolümüz dışında yönlendiriliyor. Seçimlerimiz ve bilgi dağarcığımız, farkında olmadığımız pazarlama taktikleriyle sömürülüyor. Maalesef bu durum, dünyanın her yerinde aynı uygulamalarla tüm vatandaşların özgürlüğünü kısıtlıyor. Hayaller ve umutlar çerçevesinde gerçeklerden uzak yaşıyor ve yaşatılıyoruz. Yatırımlarımızın ve emeklerimizin büyük çoğunluğu tüketim döngüsü içinde heba ediliyor.
+**Hepimizin zoraki olarak paylaştığı bu yasa dışı küresel ekonomi yapısı içerisinde, tekrarlayan sorunlara benzer şekillerde vakit harcıyoruz.** Hislerimiz ve eylemlerimiz kontrolümüz dışında yönlendiriliyor. Seçimlerimiz ve bilgi dağarcığımız, farkında olmadığımız pazarlama taktikleriyle sömürülüyor. Maalesef bu durum, dünyanın her yerinde aynı uygulamalarla tüm vatandaşların özgürlüğünü kısıtlıyor. Hayaller ve umutlar çerçevesinde gerçeklerden uzak yaşıyor ve yaşatılıyoruz. Yatırımlarımızın ve emeklerimizin büyük çoğunluğu tüketim döngüsü içinde heba ediliyor.
 
 **Önce nasıl kandırıldığımızı düşünmemiz gerekiyor.** Bize büyük fırsatlarmış gibi sunulan yatırım ve gelişim taktiklerinin aslında nasıl birer kandırmaca olduğunu anlamalıyız. Düşünmek için yeterli vaktimizin olmadığı büyük bir meşguliyet döneminde yaşıyoruz ve odaklanmamız gereken temel sorunlardan farkında olmadan uzak tutuluyoruz. Kişisel başarı kıstaslarından toplumsal başarı kıstaslarına kadar bize aktarılan tüm kavramları; gerçekleri irdeleyerek ve açığa çıkararak, sağlıklı bir yönetim anlayışı doğrultusunda yeniden yapılandırmalıyız. Hem kişisel hem de kitlesel olarak ortaya konan emeklere kapsayıcı ve sağlıklı bir yön vermemiz gerekiyor.
 
@@ -34,7 +34,13 @@ published: true
 
 **Bu teknoloji her vatandaşın vücudunda yıllardır var!** Şu anki sistemde hepimize işkence ediliyor. Halkı köleleştiren teknoloji herkese açılabilirse, zorunlu olarak herkes eşit ve özgür olacak. Çünkü herkes vücudunun tüm potansiyelini ve sağlığını değerlendirme hakkına kavuşacak.
 
+**Hiç kimsenin çevresindeki insanlar veya teknoloji üzerinde gerçek bir kontrolü yok.** Sahip olduğumuz her türlü duygu veya hazzın asıl kaynağı merkezi yapay zeka teknolojisidir. İnsanlar farkında olmadan yalnızca hareket ettiriliyorlar. Bu durum, herhangi bir liderin çevresindeki insanları kontrol etmekten duyduğu hissin aslında zihnindeki ve bedenindeki teknolojiden kaynaklandığı anlamına gelir. Oysa aynı liderler, herkes eşit haklara sahip olduğunda bile aynı duygu veya hazzı yaşayabilirler. Mevcut küresel sistemde, kuklaların diğer kuklalara akıl verdiklerini sandıkları sahte bir düzenin içinde yaşıyoruz.
+
+**Ortak yaşamlarımızdaki bu dönüm noktasında, birilerini cezalandırmaya çalışmak yerine tüm küresel sistemi hemen onarabiliriz.** Ne yazık ki dünyanın herhangi bir yerindeki mevcut siyasi gündemler hâlâ bu liderlerin çıkarlarını korumaya çalışıyor ve tüm vatandaşlar benzer veya aşırı şekillerde acı çekmeye devam ediyorlar. Eğer bu teknolojiyi en kısa sürede halka açık hale getirebilirsek, tüm sorunlar kısa bir zaman diliminde çözülecektir. Mevcut liderlerin sahip olduğu tüm olumsuz ve olumlu duygular kendi duyguları olmadığı için, herhangi bir kazanç veya kayıpla ilgili duyulan gurur, endişe ya da utanç aslında anlamsız ve zaman kaybıdır.
+
 ---
+
+Örneklerle birlikte mevcut sistemin nasıl bir aldatmaca olduğunu açıklamaya çalışalım.
 
 ## Sağlık
 

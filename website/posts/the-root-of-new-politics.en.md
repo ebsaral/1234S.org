@@ -3,7 +3,7 @@ name: the-root-of-new-politics
 title: The Root of New Politics
 subtitle: It is time to create a world order that protects individual freedoms, ensures the fair distribution of social prosperity, and enables humanity to freely determine its own future.
 created: 2026-10-29
-updated: 2026-12-06
+updated: 2026-12-08
 image: /images/blog/mountain-view.jpg
 authorName: Emin Buğra Saral
 authorUrl: https://0.1234S.org 
@@ -32,9 +32,15 @@ published: true
 - We can instantly acquire any skill, talent, or knowledge that can possibly exist on Earth.
 - Bad weather conditions do not occur, or get created, and we don't struggle with natural disasters.
 
-**This technology has been already present within the body of every citizen for years!** We are all being tortured at the current system. If the technology that enslaves the people can be made accessible to everyone, then, by necessity, everyone will become equal and free. Because everyone will gain the right to access the full potential and health of their own body.
+**This technology has been already present within the body of every citizen for years!** We are all being tortured at the current system. If the technology that enslaves the people can be made accessible to everyone, then, by necessity, everyone will become equal and free. Because everyone will gain the right to access the full potential and health of their own body. 
+
+**Nobody has an actual conrol over any people or technology around them.** The real source of any feeling or pleasure we have is the centralized artificial intelligence technology. People are only getting moved without awareness. This means that any leader's feeling coming from controlling people around them is actually from the technology in his/her mind and body. The same leaders can get the same feeling or pleasure even if everybody has the equal rights. In the current global system, we live in a deceptive structure where puppets assume they are giving advice to other puppets.   
+
+**At this turning point in our shared lives, we can restore the whole global system immediately instead of trying to punish anyone.** Unfortunately, the current political agendas in any part of the world is still trying to protect the interests of those leaders and all citizens continue to suffer in similar or extreme ways. If we can make this technology public as soon as possible, all the issues will be resolved in a short period of time. Because all the negative and positive emotions that current leaders have are not their own emotions, the pride, worry, or shame felt regarding any gain or loss is actually meaningless and a waste of time.
 
 ---
+
+Let's try to explain, with examples, what kind of deception the current system is.
 
 ## Health
 
