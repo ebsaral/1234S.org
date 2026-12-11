@@ -160,11 +160,6 @@ const Action = () => {
             })}
           </div>
         )}
-        {content.message1 && (
-          <div className='max-w-5xl mx-auto mt-8 text-center flex flex-col lg:flex-row items-center justify-center gap-6 text-xl sm:text-3xl lg:text-3xl text-gray-900 [&_strong]:font-semibold'>
-            <MarkdownRenderer>{content.message1.value}</MarkdownRenderer>
-          </div>
-        )}
 
         <Card
           ref={(el) => {
@@ -178,6 +173,11 @@ const Action = () => {
         >
           <CardContent className='p-8 flex flex-col sm:items-center gap-4 whitespace-pre-line'>
             <div className='col-span-6'>
+              {content.message1 && (
+                <div className='max-w-5xl mx-auto text-center mb-8 flex flex-col lg:flex-row items-center justify-center text-xl sm:text-3xl lg:text-3xl text-gray-900 [&_strong]:font-semibold'>
+                  <MarkdownRenderer>{content.message1.value}</MarkdownRenderer>
+                </div>
+              )}
               <div className='flex items-center justify-center text-xl font-bold text-rose-700 mb-8 mt-[-5]'>
                 <GiLifeSupport className='text-rose-700 transition-all animate-soft-glow' size={80} />
               </div>
