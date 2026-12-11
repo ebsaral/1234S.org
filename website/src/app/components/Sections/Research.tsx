@@ -102,9 +102,7 @@ const Research = () => {
             return (
               <div
                 key={index}
-                className={`item flex flex-col gap-6 bg-gray-700 rounded-lg p-6 text-left ${
-                  jamMode ? 'jam-card' : 'hover:scale-105 transition-transform duration-300'
-                }`}
+                className={`item flex flex-col gap-6 bg-gray-700 rounded-lg p-6 text-left ${jamMode ? 'jam-card' : ''}`}
                 style={
                   jamMode && style
                     ? {
