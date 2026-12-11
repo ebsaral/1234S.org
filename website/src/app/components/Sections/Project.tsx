@@ -76,19 +76,16 @@ const Project = () => {
           </h2>
         </div>
       </div>
-
       <article className='prose-custom-all max-w-4xl mx-auto my-8 text-left'>
         <MarkdownRenderer>{content.explanation.value}</MarkdownRenderer>
       </article>
-
       {content.message && (
         <div className='max-w-4xl mx-auto mb-10 text-center flex flex-col lg:flex-row items-center justify-center gap-6'>
           <div className='text-lg sm:text-xl lg:text-2xl text-white py-4 px-8 rounded-xl bg-emerald-700'>
-            {content.message.description}
+            {content.message.value}
           </div>
         </div>
       )}
-
       <div className='max-w-5xl mx-auto relative top-0 flex flex-col items-center justify-start'>
         {content.items && (
           <div className='grid grid-cols-1 md:grid-cols-2 gap-10 mb-12 mx-auto'>
@@ -131,23 +128,14 @@ const Project = () => {
           </div>
         )}
       </div>
-
-      <Link
-        href={content.reading.href.value}
-        className='group relative prose-custom-all text-gray-900 flex flex-row items-center gap-6 min-w-xl w-fit px-6 sm:px-10 bg-purple-200/50 p-4 rounded-2xl mx-auto mt-2 mb-10 z-10 text-left'
-      >
-        <div className='group-hover:scale-110 transition-all duration-300 flex items-center justify-center w-16 h-16 aspect-square p-2 bg-emerald-200 rounded-full shrink-0'>
-          <FcReading className='w-full h-full' />
-        </div>
-
-        <div className='text-lg sm:text-xl lg:text-2xl group-hover:underline'>{content.reading.text.value}</div>
-      </Link>
-
-      {content.message && (
-        <div className='max-w-5xl mx-auto mt-8 text-center flex flex-col lg:flex-row items-center justify-center gap-6 text-xl sm:text-3xl lg:text-3xl text-gray-900 [&_strong]:font-semibold'>
-          <MarkdownRenderer>{content.message.title.value}</MarkdownRenderer>
-        </div>
-      )}
+      <div className='text-center'>
+        <Link
+          href={content.reading.href.value}
+          className='relative z-10 inline-flex items-center justify-center rounded-full bg-white px-7 py-3 my-5 text-lg font-semibold text-blue-950 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:bg-purple-100 hover:shadow-xl focus-visible:outline-hidden focus-visible:ring-4 focus-visible:ring-white/50 active:translate-y-0 active:scale-95'
+        >
+          <div className='max-w-4xl mx-auto text-center'>{content.reading.text.value}</div>
+        </Link>
+      </div>
     </section>
   );
 };

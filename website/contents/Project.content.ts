@@ -61,24 +61,18 @@ const pageContent = {
         }),
       },
     ],
-    message: {
-      title: t({
-        en: '**Justice in Nature is in constant motion!**',
-        tr: '**Doğadaki Adalet sürekli hareket halinde!**',
-      }),
-      description: t({
-        en: 'Better health. More luck. Countless opportunities.',
-        tr: 'Daha iyi sağlık. Daha fazla şans. Sayısız fırsat.',
-      }),
-    },
+    message: t({
+      en: 'Better health. More luck. Countless opportunities.',
+      tr: 'Daha iyi sağlık. Daha fazla şans. Sayısız fırsat.',
+    }),
     reading: {
       href: t({
         en: '/en/blog/the-root-of-new-politics',
         tr: '/tr/blog/yeni-siyasetin-kokeni',
       }),
       text: t({
-        en: 'Read The Details',
-        tr: 'Detayları Okuyun',
+        en: 'Read Our Article',
+        tr: 'Makalemizi Okuyun',
       }),
     },
   },

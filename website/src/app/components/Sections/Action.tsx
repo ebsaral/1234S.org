@@ -160,11 +160,12 @@ const Action = () => {
             })}
           </div>
         )}
-        {content.message && (
-          <div className='max-w-5xl mx-auto my-8 text-center flex flex-col lg:flex-row items-center justify-center gap-6 text-xl sm:text-3xl lg:text-3xl text-gray-900 [&_strong]:font-semibold'>
-            <MarkdownRenderer>{content.message.value}</MarkdownRenderer>
+        {content.message1 && (
+          <div className='max-w-5xl mx-auto mt-8 text-center flex flex-col lg:flex-row items-center justify-center gap-6 text-xl sm:text-3xl lg:text-3xl text-gray-900 [&_strong]:font-semibold'>
+            <MarkdownRenderer>{content.message1.value}</MarkdownRenderer>
           </div>
         )}
+
         <Card
           ref={(el) => {
             refs.current[content.items.length] = el;
@@ -180,6 +181,11 @@ const Action = () => {
               <div className='flex items-center justify-center text-xl font-bold text-rose-700 mb-8 mt-[-5]'>
                 <GiLifeSupport className='text-rose-700 transition-all animate-soft-glow' size={80} />
               </div>
+              {content.message2 && (
+                <div className='max-w-5xl mx-auto my-8 text-center flex flex-col lg:flex-row items-center justify-center gap-6 text-xl sm:text-3xl lg:text-3xl text-gray-900 [&_strong]:font-semibold'>
+                  <MarkdownRenderer>{content.message2.value}</MarkdownRenderer>
+                </div>
+              )}
               <article className='prose-custom-all text-left'>
                 <MarkdownRenderer>{content.support.value}</MarkdownRenderer>
               </article>
