@@ -1,4 +1,4 @@
-import { insert, t, type Dictionary } from 'intlayer';
+import { t, type Dictionary } from 'intlayer';
 
 const pageContent = {
   key: 'license',

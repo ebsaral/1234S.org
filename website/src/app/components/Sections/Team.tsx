@@ -3,12 +3,12 @@
 import { useIntlayer } from 'next-intlayer';
 
 import Link from 'next/link';
-import CustomFlower from '../Custom/CustomFlower';
-import TeamMember from '../TeamMember';
-import { MarkdownRenderer } from 'react-intlayer/markdown';
 import { FcReading } from 'react-icons/fc';
 import { HiOutlineExternalLink } from 'react-icons/hi';
 import { MdOutlineMailOutline } from 'react-icons/md';
+import { MarkdownRenderer } from 'react-intlayer/markdown';
+import CustomFlower from '../Custom/CustomFlower';
+import TeamMember from '../TeamMember';
 
 const Team = () => {
   const id = 'team';
@@ -32,7 +32,7 @@ const Team = () => {
 
       {content.members && content.members.length && (
         <div className='max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 px-8 sm:px-20 justify-stretch items-top gap-4 z-10 relative'>
-          {content.members.map((member, index) => (
+          {content.members.map((member: (typeof content.members)[number], index: number) => (
             <TeamMember key={index} member={member} index={index} />
           ))}
         </div>

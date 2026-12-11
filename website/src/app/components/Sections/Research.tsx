@@ -58,12 +58,7 @@ const Research = () => {
   const [styles, setStyles] = useState<BeatStyle[]>([]);
 
   useEffect(() => {
-    if (!jamMode) {
-      setStyles([]);
-      return;
-    }
-
-    setStyles(generateStyles(content.projects.items.length));
+    if (!jamMode) return;
 
     const interval = setInterval(() => {
       setStyles(generateStyles(content.projects.items.length));
@@ -71,6 +66,13 @@ const Research = () => {
 
     return () => clearInterval(interval);
   }, [jamMode, content.projects.items.length]);
+
+  const toggleJamMode = () => {
+    if (!jamMode) {
+      setStyles(generateStyles(content.projects.items.length));
+    }
+    setJamMode((enabled) => !enabled);
+  };
 
   return (
     <>
@@ -92,9 +94,9 @@ const Research = () => {
 
         <div
           className='research max-w-5xl mx-auto mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8'
-          onClick={() => jamMode && setJamMode((v) => !v)}
+          onClick={toggleJamMode}
         >
-          {content.projects.items.map((item, index) => {
+          {content.projects.items.map((item: (typeof content.projects.items)[number], index: number) => {
             const style = styles[index];
 
             const glow = style && randomBetween(JAM_CONFIG.glowMin, JAM_CONFIG.glowMax);

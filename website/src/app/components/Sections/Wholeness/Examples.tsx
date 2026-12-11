@@ -22,7 +22,7 @@ const Examples = ({ className = '' }: { className?: string }) => {
       </div>
 
       <div className='p-6 text-left grid grid-cols-1 sm:grid-cols-2 gap-0 sm:gap-10'>
-        {content.examples.items.map((item, index) => (
+        {content.examples.items.map((item: (typeof content.examples.items)[number], index: number) => (
           <div key={index}>
             <h4 className='relative -left-5 -top-2 flex flex-row items-center justify-start gap-1'>
               <div className='relative -right-3 text-right font-bold text-5xl text-blue-200/90'>{index + 1}</div>

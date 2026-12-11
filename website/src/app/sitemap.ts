@@ -22,7 +22,7 @@ const sitemap = (): MetadataRoute.Sitemap => {
   const data: MetadataRoute.Sitemap = allPaths.flatMap((path) => {
     const multilingual = getMultilingualUrls(`${BASE_URL}${path}`);
 
-    return Object.entries(multilingual).map(([_, url]) => ({
+    return Object.entries(multilingual).map(([, url]) => ({
       url,
       lastModified: now,
       alternates: {

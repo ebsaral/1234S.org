@@ -8,7 +8,7 @@ export default function ClientMenuSetter({ root }: { root: string }) {
 
   useEffect(() => {
     setActiveMenu({ root });
-  }, []);
+  }, [root, setActiveMenu]);
 
   return null;
 }

@@ -8,13 +8,13 @@ import { MarkdownRenderer } from 'react-intlayer/markdown';
 import AnimatedLogo from '../Custom/AnimatedLogo';
 import MarkdownProvider from '../Custom/MarkdownProvider';
 import Title from '../Custom/Title';
+import VideoModalPlayer from '../Custom/VideoModalPlayer';
 import Action from '../Sections/Action';
 import Project from '../Sections/Project';
 import Research from '../Sections/Research';
 import Story from '../Sections/Story';
 import Team from '../Sections/Team';
 import Testimonials from '../Sections/Testimonials';
-import VideoModalPlayer from '../Custom/VideoModalPlayer';
 
 const Home = () => {
   const metadata = useIntlayer('page-metadata');
@@ -24,7 +24,7 @@ const Home = () => {
 
   useEffect(() => {
     setActiveMenu({ root: 'home' });
-  }, []);
+  }, [setActiveMenu]);
 
   return (
     <MarkdownProvider>

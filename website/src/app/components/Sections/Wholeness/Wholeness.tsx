@@ -22,7 +22,7 @@ const Wholeness = ({ id }: { id: string }) => {
     if (isIntersecting) {
       setActiveMenu({ root: 'philosophy', child: id });
     }
-  }, [ref.current, isIntersecting]);
+  }, [id, isIntersecting, setActiveMenu]);
 
   return (
     <section id={id} ref={ref} className='relative max-w-screen mx-auto overflow-hidden py-0'>

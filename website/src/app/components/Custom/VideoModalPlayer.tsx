@@ -1,7 +1,12 @@
 'use client';
 
-import React, { useState, useRef, useEffect } from 'react';
+import Image from 'next/image';
+import React, { useEffect, useRef, useState } from 'react';
 import { useIntlayer } from 'react-intlayer';
+
+type FullscreenElement = HTMLDivElement & {
+  webkitRequestFullscreen?: () => Promise<void> | void;
+};
 
 interface VideoModalPlayerProps {
   /**
@@ -58,7 +63,7 @@ export default function VideoModalPlayer({
 
   const requestFullscreen = () => {
     if (!containerRef.current) return;
-    const elem = containerRef.current as any;
+    const elem = containerRef.current as FullscreenElement;
 
     if (elem.requestFullscreen) {
       elem.requestFullscreen().catch(() => {});
@@ -105,7 +110,14 @@ export default function VideoModalPlayer({
         {!isPlayingInline ? (
           /* Thumbnail trigger for inline player when autoPlay={false} */
           <div onClick={handleOpen} className='group relative h-full w-full cursor-pointer'>
-            <img src={displayThumbnail} alt={title} className='h-full w-full object-cover' />
+            <Image
+              src={displayThumbnail}
+              alt={title}
+              fill
+              unoptimized
+              sizes='(max-width: 1024px) 100vw, 50vw'
+              className='object-cover'
+            />
             <div className='absolute inset-0 flex items-center justify-center bg-black/30 transition-colors group-hover:bg-black/40'>
               <div className='flex h-14 w-14 items-center justify-center rounded-full bg-white/90 text-black shadow-xl transition-transform duration-500 group-hover:scale-[1.25]'>
                 <span className='ml-1 text-xl'>▶</span>
@@ -140,7 +152,14 @@ export default function VideoModalPlayer({
           isShort ? 'aspect-9/16 max-w-lg mx-auto' : 'aspect-video w-full'
         }`}
       >
-        <img src={displayThumbnail} alt={title} className='h-full w-full object-cover' />
+        <Image
+          src={displayThumbnail}
+          alt={title}
+          fill
+          unoptimized
+          sizes='(max-width: 1024px) 100vw, 50vw'
+          className='object-cover'
+        />
         <div className='absolute inset-0 flex items-center justify-center bg-black/30 transition-colors group-hover:bg-black/40'>
           <div className='flex h-14 w-14 items-center justify-center rounded-full bg-white/90 text-black shadow-xl transition-transform duration-500 group-hover:scale-[1.5]'>
             <span className='ml-1 text-xl'>▶</span>

@@ -34,7 +34,7 @@ const BlogPost = ({
 
   useEffect(() => {
     setActiveMenu({ root: 'blog' });
-  }, []);
+  }, [setActiveMenu]);
 
   useEffect(() => {}, [locale]);
 

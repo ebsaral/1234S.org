@@ -42,12 +42,13 @@ const Blog = ({ posts }: { posts: Post[] }) => {
       },
     );
 
-    refs.current.forEach((ref) => {
+    const observedRefs = [...refs.current];
+    observedRefs.forEach((ref) => {
       if (ref) observer.observe(ref);
     });
 
     return () => {
-      refs.current.forEach((ref) => {
+      observedRefs.forEach((ref) => {
         if (ref) observer.unobserve(ref);
       });
     };
@@ -55,7 +56,7 @@ const Blog = ({ posts }: { posts: Post[] }) => {
 
   useEffect(() => {
     setActiveMenu({ root: 'blog' });
-  }, []);
+  }, [setActiveMenu]);
 
   const getItems = () => {
     const items = posts.filter((post) => post.metadata.locale == locale);

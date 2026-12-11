@@ -1,17 +1,16 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
-import { useIntlayer } from 'react-intlayer';
-import { MarkdownRenderer } from 'react-intlayer/markdown';
+import { FaFileAlt } from 'react-icons/fa';
 import { FaBuildingShield } from 'react-icons/fa6';
 import { GiLifeSupport } from 'react-icons/gi';
-import { FaFileAlt } from 'react-icons/fa';
+import { useIntlayer } from 'react-intlayer';
+import { MarkdownRenderer } from 'react-intlayer/markdown';
 import { Card, CardContent } from '../ui/card';
 
 const Action = () => {
   const id = 'action';
-  const sectionKey = 'action';
-  const content = useIntlayer(`${sectionKey}-section`);
+  const content = useIntlayer('action-section');
 
   const refs = useRef<(HTMLDivElement | null)[]>([]);
   const [visibleItems, setVisibleItems] = useState<boolean[]>(Array(content.items.length).fill(false));
@@ -33,12 +32,13 @@ const Action = () => {
       },
     );
 
-    refs.current.forEach((ref) => {
+    const observedRefs = [...refs.current];
+    observedRefs.forEach((ref) => {
       if (ref) observer.observe(ref);
     });
 
     return () => {
-      refs.current.forEach((ref) => {
+      observedRefs.forEach((ref) => {
         if (ref) observer.unobserve(ref);
       });
     };
@@ -61,7 +61,7 @@ const Action = () => {
             <FaFileAlt size={24} />
           </div>
           <article className='prose-custom-all text-left w-full'>
-            <MarkdownRenderer>{(content.UNComplaint as any).value}</MarkdownRenderer>
+            <MarkdownRenderer>{content.UNComplaint.value}</MarkdownRenderer>
           </article>
         </div>
       )}
@@ -72,7 +72,7 @@ const Action = () => {
             <FaFileAlt size={24} />
           </div>
           <article className='prose-custom-all text-left w-full'>
-            <MarkdownRenderer>{(content.yargitayComplaint as any).value}</MarkdownRenderer>
+            <MarkdownRenderer>{content.yargitayComplaint.value}</MarkdownRenderer>
           </article>
         </div>
       )}
@@ -117,7 +117,7 @@ const Action = () => {
       <div className='max-w-5xl mx-auto relative mb-10 flex flex-col items-center justify-start'>
         {content.items && (
           <div className='grid grid-cols-1 md:grid-cols-2 gap-10 mb-12 mx-auto w-full'>
-            {content.items.map((example, index) => {
+            {content.items.map((example: (typeof content.items)[number], index: number) => {
               const title = example.title;
               const subtitle = example.subtitle;
               const status = example.status;

@@ -1,10 +1,9 @@
 'use client';
 
 import React from 'react';
-import { useIntersectionObserver } from '../hooks/useScrollEffects';
 
 const VideoSection = () => {
-  const [videoRef, _] = useIntersectionObserver();
+  const videoRef = React.useRef(null);
 
   return (
     <section id='video-section' ref={videoRef} className='w-full py-16 bg-linear-to-b from-white to-gray-50'>

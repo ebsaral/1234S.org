@@ -1,7 +1,7 @@
 'use client';
 import { motion } from 'framer-motion';
 import Image from 'next/image';
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useIntlayer, useLocale } from 'react-intlayer';
 
 export default function Testimonials() {
@@ -15,12 +15,12 @@ export default function Testimonials() {
   const containerRef = useRef<HTMLDivElement>(null);
   const slideSec = 5;
 
-  const slideNext = () => {
+  const slideNext = useCallback(() => {
     setActiveIndex((prev) => (prev + 1) % content.items.length);
-  };
-  const slidePrev = () => {
+  }, [content.items.length]);
+  const slidePrev = useCallback(() => {
     setActiveIndex((prev) => (prev - 1 + content.items.length) % content.items.length);
-  };
+  }, [content.items.length]);
 
   // Auto-slide
   useEffect(() => {
@@ -31,7 +31,7 @@ export default function Testimonials() {
     return () => {
       if (autoSlideRef.current) clearTimeout(autoSlideRef.current);
     };
-  }, [activeIndex, isHovered]);
+  }, [activeIndex, isHovered, slideNext]);
 
   useEffect(() => {
     if (!hasMounted.current) {
@@ -61,7 +61,7 @@ export default function Testimonials() {
     };
     window.addEventListener('keydown', handleKey);
     return () => window.removeEventListener('keydown', handleKey);
-  }, []);
+  }, [slideNext, slidePrev]);
 
   return (
     <section className='relative w-full pt-20 pb-10 px-4 bg-linear-to-br from-indigo-100 via-white to-emerald-100'>
@@ -88,7 +88,7 @@ export default function Testimonials() {
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}
         >
-          {content.items.map((item, i) => {
+          {content.items.map((item: (typeof content.items)[number], i: number) => {
             const isActive = i === activeIndex;
             return (
               <motion.div
@@ -124,7 +124,7 @@ export default function Testimonials() {
         </div>
         {/* Slider Dots */}
         <div className='flex justify-center gap-3 mt-4'>
-          {content.items.map((_, i) => {
+          {content.items.map((_: (typeof content.items)[number], i: number) => {
             const isActive = i === activeIndex;
             return (
               <button
@@ -195,7 +195,7 @@ export default function Testimonials() {
           <div className='relative flex-1 w-full min-h-0'>
             {/* 4. Scrollable Container */}
             <div className='absolute inset-0 p-4 chat-scroll-container'>
-              {content.chatBox.items.map((chatItem, index) => (
+              {content.chatBox.items.map((chatItem: (typeof content.chatBox.items)[number], index: number) => (
                 <div key={index} className={`flex items-start mb-4 ${index % 2 === 0 ? '' : 'justify-end'}`}>
                   {index % 2 === 0 && (
                     <div className='flex h-12 w-12 shrink-0 aspect-square items-center justify-center rounded-full bg-indigo-600 font-semibold text-white uppercase select-none mr-2'>

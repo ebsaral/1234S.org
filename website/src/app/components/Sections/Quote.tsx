@@ -1,4 +1,4 @@
-const Quote = ({ className, quoteClassName, text }: { className?: string; quoteClassName?: string; text: string }) => {
+const Quote = ({ quoteClassName, text }: { quoteClassName?: string; text: string }) => {
   return (
     <div className='relative'>
       <blockquote

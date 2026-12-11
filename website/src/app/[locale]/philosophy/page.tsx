@@ -24,9 +24,7 @@ export const generateMetadata = async ({ params }: LocalPromiseParams): Promise<
   };
 };
 
-const Page: NextPageIntlayer = async ({ params }) => {
-  // const { locale } = await params;
-
+const Page: NextPageIntlayer = async () => {
   return <Philosophy />;
 };
 

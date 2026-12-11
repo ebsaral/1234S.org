@@ -58,7 +58,7 @@ const Analogy = ({ className }: { className?: string }) => {
             <GiHealthPotion className='animate-jump absolute -bottom-3' size={30} />
           </div>
           <div className='grid md:grid-cols-2 gap-6'>
-            {content.analogy.examples.map((example, index) => {
+            {content.analogy.examples.map((example: (typeof content.analogy.examples)[number], index: number) => {
               const IconComponent = getHealthExampleIcon(index);
               const content = example;
 

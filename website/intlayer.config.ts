@@ -1,9 +1,11 @@
 import { getAllPosts } from '@/app/lib/posts';
-import { Locales, LocalesValues, type IntlayerConfig } from 'intlayer';
+import { Locales, type IntlayerConfig } from 'intlayer';
 import { nextjsRewrite } from 'intlayer/routing';
 import { availableLocales, defaultLocale } from './helpers';
 
-const rewrites: { [key: string]: Record<LocalesValues, string> } = {};
+type BlogPostRewrite = { en: string; tr: string };
+
+const rewrites: { [key: string]: BlogPostRewrite } = {};
 
 getAllPosts().forEach((post) => {
   const key = `/[locale]/blog/${post.metadata.slug}`;

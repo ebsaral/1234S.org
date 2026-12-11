@@ -25,8 +25,7 @@ export const generateMetadata = async ({ params }: LocalPromiseParams): Promise<
   };
 };
 
-const Page: NextPageIntlayer = async ({ params }) => {
-  // const { locale } = await params;
+const Page: NextPageIntlayer = async () => {
   const posts = getAllPosts();
   return <Blog posts={posts} />;
 };

@@ -10,8 +10,6 @@ import { useEffect, useRef, useState } from 'react';
 import { LuMessageCircleQuestion } from 'react-icons/lu';
 import AccordionItem from './AccordionItem';
 
-const HEADER_OFFSET = 96;
-
 const FAQ = ({ id }: { id?: string }) => {
   const sectionKey = 'faq';
   const content = useIntlayer(`${sectionKey}-section`);
@@ -27,7 +25,7 @@ const FAQ = ({ id }: { id?: string }) => {
       }
       setActiveMenu({ root: 'philosophy', child: id });
     }
-  }, [isIntersecting]);
+  }, [id, isIntersecting, setActiveMenu, setHash]);
 
   const [open, setOpen] = useState<number[]>([]);
   const itemRefs = useRef<(HTMLDivElement | null)[]>([]);
@@ -35,15 +33,6 @@ const FAQ = ({ id }: { id?: string }) => {
 
   const toggle = (i: number) => {
     setOpen((prev) => (prev.includes(i) ? prev.filter((x) => x !== i) : [...prev, i]));
-  };
-
-  const handleOpened = (i: number) => {
-    const el = itemRefs.current[i];
-    if (!el) return;
-
-    const y = el.getBoundingClientRect().top + window.scrollY - HEADER_OFFSET;
-
-    window.scrollTo({ top: y, behavior: 'smooth' });
   };
 
   // Keyboard navigation between headers (roving focus)
@@ -81,7 +70,7 @@ const FAQ = ({ id }: { id?: string }) => {
         </div>
       </article>
       <div className='max-w-4xl mx-auto mb-16 pl-4 sm:px-6 space-y-8' role='region' aria-label={content.title.value}>
-        {content.items.map((faq, i) => {
+        {content.items.map((faq: (typeof content.items)[number], i: number) => {
           const isOpen = open.includes(i);
           const panelId = `faq-panel-${i}`;
           const buttonId = `faq-button-${i}`;
@@ -96,7 +85,6 @@ const FAQ = ({ id }: { id?: string }) => {
                 buttonRef={(el) => (buttonRefs.current[i] = el)}
                 isOpen={isOpen}
                 onToggle={() => toggle(i)}
-                onOpened={() => handleOpened(i)}
                 onKeyDown={(e) => onKeyDown(e, i)}
                 question={faq.title.value}
                 answer={faq.subtitle.value}

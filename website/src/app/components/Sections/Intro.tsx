@@ -27,7 +27,7 @@ const Intro = ({ id }: { id?: string }) => {
     if (isIntersecting) {
       setActiveMenu({ root: 'philosophy', child: id });
     }
-  }, [ref.current, isIntersecting]);
+  }, [id, isIntersecting, setActiveMenu]);
 
   const updatePath = (scrollY = 0) => {
     if (!articleRef.current || !leftH3Ref.current || !rightH3Ref.current) return;

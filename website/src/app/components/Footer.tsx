@@ -1,11 +1,12 @@
 'use client';
 
+import Image from 'next/image';
+import Link from 'next/link';
 import { FaGithub, FaProductHunt } from 'react-icons/fa';
 import { FaFacebook, FaInstagram, FaLinkedin, FaSquareXTwitter, FaYoutube } from 'react-icons/fa6';
 import { useIntlayer } from 'react-intlayer';
 import { MarkdownRenderer } from 'react-intlayer/markdown';
 import MarkdownProvider from './Custom/MarkdownProvider';
-import Link from 'next/link';
 
 const Footer = () => {
   const content = useIntlayer('footer-section');
@@ -116,7 +117,14 @@ const Footer = () => {
                 </div>
               </div>
               <div className='flex flex-col items-center justify-center gap-3 sm:gap-5 link-underline'>
-                <img src={content.badge.release.img} alt={content.badge.release.alt.value} className='w-20 h-auto' />
+                <Image
+                  src={content.badge.release.img}
+                  alt={content.badge.release.alt.value}
+                  width={80}
+                  height={20}
+                  unoptimized
+                  className='w-20 h-auto'
+                />
                 <Link href={content.viewAssets.href.value} className=' text-gray-100 hover:no-underline'>
                   {content.viewAssets.label}
                 </Link>

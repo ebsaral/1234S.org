@@ -23,7 +23,7 @@ const Justice = ({ id }: { id?: string }) => {
     if (isIntersecting) {
       setActiveMenu({ root: 'philosophy', child: id });
     }
-  }, [isIntersecting]);
+  }, [id, isIntersecting, setActiveMenu]);
 
   return (
     <section id={id} ref={ref} className='relative max-w-screen mx-auto pt-16 overflow-hidden'>

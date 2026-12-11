@@ -6,11 +6,18 @@ const AnimatedLogo = () => {
   const content = useIntlayer('home-page');
   const screenSize = useScreenSize();
 
-  const [logoSize, setLogoSize] = useState(0);
   const MAX_SIZE = 260;
   const MID_SIZE = 220;
   const MIN_SIZE = 180;
   const IMG_MARGIN = 40;
+  const logoSize =
+    screenSize == ScreenSize.sm
+      ? MIN_SIZE
+      : screenSize == ScreenSize.md || screenSize == ScreenSize.lg
+        ? MID_SIZE
+        : screenSize == ScreenSize.xl || screenSize == ScreenSize['2xl']
+          ? MAX_SIZE
+          : 0;
 
   const [svg, setSvg] = useState('');
 
@@ -18,23 +25,7 @@ const AnimatedLogo = () => {
     fetch(content.logo.src.value)
       .then((r) => r.text())
       .then(setSvg);
-  }, []);
-
-  useEffect(() => {
-    if (screenSize == ScreenSize.sm) {
-      setLogoSize(MIN_SIZE);
-    } else if (screenSize == ScreenSize.md) {
-      setLogoSize(MID_SIZE);
-    } else if (screenSize == ScreenSize.lg) {
-      setLogoSize(MID_SIZE);
-    } else if (screenSize == ScreenSize.xl) {
-      setLogoSize(MAX_SIZE);
-    } else if (screenSize == ScreenSize['2xl']) {
-      setLogoSize(MAX_SIZE);
-    } else {
-      setLogoSize(0);
-    }
-  }, [screenSize]);
+  }, [content.logo.src.value]);
 
   const getOrbitOnCircleAnimation = () => {
     if (screenSize == ScreenSize.sm) {

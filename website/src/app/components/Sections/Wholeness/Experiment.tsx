@@ -37,7 +37,7 @@ const Experiment = ({ className = '' }: { className?: string }) => {
       </div>
 
       <div className='mt-0 p-6 text-left grid grid-cols-1 sm:grid-cols-2 gap-0 sm:gap-10'>
-        {content.experiment.steps.map((step, index) => (
+        {content.experiment.steps.map((step: (typeof content.experiment.steps)[number], index: number) => (
           <div key={index}>
             <h4 className='flex flex-row items-center justify-start gap-1 mt-0'>
               <span className='relative z-10 left-2'>{getExperimentStepIcon(index)}</span>

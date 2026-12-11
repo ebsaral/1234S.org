@@ -29,7 +29,7 @@ const Health = ({ id }: { id?: string }) => {
       }
       setActiveMenu({ root: 'philosophy', child: id });
     }
-  }, [isIntersecting]);
+  }, [id, isIntersecting, setActiveMenu, setHash]);
 
   return (
     <section id={id} ref={ref} className='relative max-w-screen mx-auto'>

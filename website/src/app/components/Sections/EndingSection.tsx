@@ -16,7 +16,7 @@ const EndingSection = ({ id }: { id: string }) => {
     if (isIntersecting) {
       setActiveMenu({ root: 'philosophy' });
     }
-  }, [isIntersecting]);
+  }, [isIntersecting, setActiveMenu]);
 
   return (
     <section id={id} ref={ref} className='-mt-10 mb-10 bg-linear-to-b from-gray-50 to-white overflow-hidden'>

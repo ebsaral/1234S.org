@@ -94,7 +94,7 @@ const Header = ({ postCount }) => {
     let element;
     try {
       element = document.querySelector(href);
-    } catch (error) {
+    } catch {
       return;
     }
     if (element) {

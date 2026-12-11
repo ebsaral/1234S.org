@@ -1,11 +1,10 @@
-import { forwardRef, ReactNode, useEffect, useRef, useState } from 'react';
+import { forwardRef } from 'react';
 import { MarkdownRenderer } from 'react-intlayer/markdown';
 
 type Props = {
   isOpen: boolean;
   index?: number;
   onToggle: () => void;
-  onOpened: () => void;
   onKeyDown: (e: React.KeyboardEvent) => void;
   question: string;
   answer: string;
@@ -15,18 +14,9 @@ type Props = {
 };
 
 const AccordionItem = forwardRef<HTMLDivElement, Props>(function AccordionItem(
-  { index, isOpen, onToggle, onOpened, onKeyDown, question, answer, panelId, buttonId, buttonRef },
+  { index, isOpen, onToggle, onKeyDown, question, answer, panelId, buttonId, buttonRef },
   ref,
 ) {
-  const innerRef = useRef<HTMLDivElement>(null);
-  const [height, setHeight] = useState('0px');
-
-  useEffect(() => {
-    if (innerRef.current) {
-      setHeight(isOpen ? `${innerRef.current.scrollHeight}px` : '0px');
-    }
-  }, [isOpen]);
-
   return (
     <div ref={ref} className='scroll-mt-28'>
       <div
@@ -64,7 +54,6 @@ const AccordionItem = forwardRef<HTMLDivElement, Props>(function AccordionItem(
         >
           <div className='overflow-hidden'>
             <article
-              ref={innerRef}
               className={`prose-custom-all max-w-none w-full px-4 sm:px-6 pb-2 text-sm sm:text-base text-gray-800 transition-all duration-300 ${
                 isOpen ? 'translate-y-0' : '-translate-y-2'
               }`}

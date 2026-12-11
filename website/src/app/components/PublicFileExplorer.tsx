@@ -1,8 +1,8 @@
 'use client';
 
-import { useEffect, useState } from 'react';
-import { useIntlayer, useLocale } from 'next-intlayer';
 import { FileNode } from '@/app/api/public-files/route';
+import { useIntlayer, useLocale } from 'next-intlayer';
+import { useEffect, useState } from 'react';
 import MarkdownProvider from './Custom/MarkdownProvider';
 import Title from './Custom/Title';
 
@@ -12,17 +12,6 @@ function formatBytes(bytes: number = 0): string {
   const sizes = ['B', 'KB', 'MB', 'GB'];
   const i = Math.floor(Math.log(bytes) / Math.log(k));
   return `${parseFloat((bytes / Math.pow(k, i)).toFixed(1))} ${sizes[i]}`;
-}
-
-function formatDate(isoString: string, locale: string): string {
-  if (!isoString) return '';
-  return new Date(isoString).toLocaleDateString(locale, {
-    month: 'short',
-    day: 'numeric',
-    year: 'numeric',
-    hour: '2-digit',
-    minute: '2-digit',
-  });
 }
 
 interface TreeItemProps {
@@ -85,13 +74,6 @@ function TreeItem({ node, locale }: TreeItemProps) {
 }
 
 export default function PublicFileExplorer() {
-  const [isMounted, setIsMounted] = useState(false);
-
-  // Prevent router actions from executing prior to client-side mount initialization
-  useEffect(() => {
-    setIsMounted(true);
-  }, []);
-
   const { locale } = useLocale();
   const content = useIntlayer('public-file-explorer');
   const metadata = useIntlayer('file-explorer-page-metadata');
@@ -101,8 +83,6 @@ export default function PublicFileExplorer() {
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    if (!isMounted) return;
-
     let ignore = false;
     async function fetchFiles() {
       setIsLoading(true);
@@ -110,8 +90,8 @@ export default function PublicFileExplorer() {
         const response = await fetch(`/api/public-files?locale=${locale}`);
         const result = await response.json();
         if (!ignore) setData(result.tree);
-      } catch (err: any) {
-        setError(err.message || content.unknownError.value);
+      } catch (err: unknown) {
+        setError(err instanceof Error && err.message ? err.message : content.unknownError.value);
       } finally {
         if (!ignore) setIsLoading(false);
       }
@@ -121,9 +101,9 @@ export default function PublicFileExplorer() {
     return () => {
       ignore = true;
     };
-  }, [locale, isMounted]);
+  }, [locale, content.unknownError.value]);
 
-  if (!isMounted || isLoading) {
+  if (isLoading) {
     return (
       <div className='relative w-full mx-auto overflow-hidden px-2 sm:px-4 py-16 bg-linear-to-br from-gray-400 to-green-100 min-h-screen text-sm text-slate-500 animate-pulse'>
         <div className='max-w-4xl mx-auto mt-4 sm:mt-16 px-3 sm:px-4 py-3 bg-slate-50 border-b border-slate-200 flex justify-between items-center rounded-t-lg'>

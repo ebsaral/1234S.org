@@ -9,7 +9,9 @@ type Menu = {
 
 const MenuContext = createContext({
   activeMenu: { root: 'home' },
-  setActiveMenu: ({ root, child }: Menu) => {},
+  setActiveMenu: (menu: Menu) => {
+    void menu;
+  },
 });
 
 export const MenuProvider = ({ children }: React.PropsWithChildren) => {

@@ -16,12 +16,6 @@ const Consequences = () => {
     let startX = 0;
     let scrollLeft = 0;
 
-    const updateEdges = () => {
-      const max = el.scrollWidth - el.clientWidth;
-    };
-
-    updateEdges();
-
     const onPointerDown = (e: PointerEvent) => {
       dragging = true;
       el.setPointerCapture(e.pointerId);
@@ -33,7 +27,6 @@ const Consequences = () => {
     const onPointerMove = (e: PointerEvent) => {
       if (!dragging) return;
       el.scrollLeft = scrollLeft - (e.clientX - startX);
-      updateEdges();
     };
 
     const onPointerUp = () => {
@@ -41,22 +34,17 @@ const Consequences = () => {
       el.style.cursor = 'grab';
     };
 
-    const onScroll = () => updateEdges();
-
     el.addEventListener('pointerdown', onPointerDown);
     el.addEventListener('pointermove', onPointerMove);
     el.addEventListener('pointerup', onPointerUp);
     el.addEventListener('pointercancel', onPointerUp);
     el.addEventListener('mouseleave', onPointerUp);
-    el.addEventListener('scroll', onScroll);
-
     return () => {
       el.removeEventListener('pointerdown', onPointerDown);
       el.removeEventListener('pointermove', onPointerMove);
       el.removeEventListener('pointerup', onPointerUp);
       el.removeEventListener('pointercancel', onPointerUp);
       el.removeEventListener('mouseleave', onPointerUp);
-      el.removeEventListener('scroll', onScroll);
     };
   }, []);
 
@@ -76,7 +64,7 @@ const Consequences = () => {
           </div>
         </div>
 
-        {content.consequences.items.map((item, index) => {
+        {content.consequences.items.map((item: (typeof content.consequences.items)[number], index: number) => {
           return (
             <div key={index} className='row row-item'>
               <div className=''>

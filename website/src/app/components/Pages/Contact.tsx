@@ -11,7 +11,7 @@ const Contact = () => {
   const { setActiveMenu } = useMenu();
   useEffect(() => {
     setActiveMenu({ root: 'contact' });
-  }, []);
+  }, [setActiveMenu]);
   return (
     <main>
       <Title title={content.title.value} />

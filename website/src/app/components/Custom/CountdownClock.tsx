@@ -37,8 +37,6 @@ type DigitProps = {
 const Digit = memo(function Digit({ value }: DigitProps) {
   const prevRef = useRef<string>(value);
 
-  const prev = prevRef.current;
-
   useEffect(() => {
     if (value !== prevRef.current) {
       prevRef.current = value;

@@ -21,7 +21,7 @@ const Philosophy = () => {
   const { setActiveMenu } = useMenu();
   useEffect(() => {
     setActiveMenu({ root: 'philosophy' });
-  }, []);
+  }, [setActiveMenu]);
   return (
     <MarkdownProvider>
       <main>

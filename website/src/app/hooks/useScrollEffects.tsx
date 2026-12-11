@@ -1,9 +1,17 @@
 'use client';
 
-import { RefObject, useEffect, useRef, useState } from 'react';
+import { RefObject, useEffect, useRef, useState, useSyncExternalStore } from 'react';
+
+const subscribeToScroll = (callback: () => void) => {
+  window.addEventListener('scroll', callback, { passive: true });
+  return () => window.removeEventListener('scroll', callback);
+};
+
+const getScrollY = () => window.scrollY;
+const getServerScrollY = () => 0;
 
 export const useScrollEffects = () => {
-  const [scrollY, setScrollY] = useState(0);
+  const scrollY = useSyncExternalStore(subscribeToScroll, getScrollY, getServerScrollY);
   const [scrollDirection, setScrollDirection] = useState<'up' | 'down'>('down');
   const lastScrollY = useRef(0);
 
@@ -11,17 +19,13 @@ export const useScrollEffects = () => {
     const handleScroll = () => {
       const currentScrollY = window.scrollY;
 
-      setScrollY(currentScrollY);
       setScrollDirection(currentScrollY > lastScrollY.current ? 'down' : 'up');
-
       lastScrollY.current = currentScrollY;
     };
 
-    lastScrollY.current = window.scrollY;
-    setScrollY(window.scrollY);
-
     window.addEventListener('scroll', handleScroll, { passive: true });
 
+    lastScrollY.current = window.scrollY;
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -44,9 +48,10 @@ export const useIntersectionObserver = (ref: RefObject<HTMLDivElement | null>, o
         },
       );
 
-      if (ref.current) observer.observe(ref.current);
+      const element = ref.current;
+      if (element) observer.observe(element);
       return () => {
-        if (ref.current) observer.unobserve(ref.current);
+        if (element) observer.unobserve(element);
       };
     }
   }, [ref, options]);

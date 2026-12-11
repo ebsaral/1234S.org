@@ -5,9 +5,10 @@
   "scripts": {
     "intlayer:build": "intlayer build",
     "dev": "next dev",
-    "build": "next build",
+    "build": "yarn typecheck && next build",
     "start": "next start",
     "lint": "eslint",
+    "typecheck": "intlayer build && tsc --noEmit",
     "editor": "cross-env NODE_ENV=development yarn intlayer-editor start -e development",
     "prettier-all": "prettier . --write",
     "prepare": "cd .. && husky ./website/.husky"
@@ -53,6 +54,7 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "@typescript/native": "npm:typescript@^7.0.2",
     "country-flag-icons": "^1.6.20",
     "cross-env": "^10.0.0",
     "eslint": "^10.16.0",
@@ -64,6 +66,6 @@
     "prettier": "3.10.2",
     "prettier-plugin-organize-imports": "^4.3.0",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2"
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
   }
 }

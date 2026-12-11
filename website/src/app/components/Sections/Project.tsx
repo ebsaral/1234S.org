@@ -4,12 +4,10 @@ import { useIntlayer } from 'react-intlayer';
 
 import { LuGift, LuGlobe, LuHeart, LuImagePlay, LuLightbulb, LuTreeDeciduous } from 'react-icons/lu';
 
+import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { MarkdownRenderer } from 'react-intlayer/markdown';
 import { Card, CardContent } from '../ui/card';
-import Link from 'next/link';
-import { FcReading } from 'react-icons/fc';
-
 const Project = () => {
   const id = 'mission';
   const sectionKey = 'project';
@@ -35,12 +33,13 @@ const Project = () => {
       },
     );
 
-    refs.current.forEach((ref) => {
+    const observedRefs = [...refs.current];
+    observedRefs.forEach((ref) => {
       if (ref) observer.observe(ref);
     });
 
     return () => {
-      refs.current.forEach((ref) => {
+      observedRefs.forEach((ref) => {
         if (ref) observer.unobserve(ref);
       });
     };
@@ -89,7 +88,7 @@ const Project = () => {
       <div className='max-w-5xl mx-auto relative top-0 flex flex-col items-center justify-start'>
         {content.items && (
           <div className='grid grid-cols-1 md:grid-cols-2 gap-10 mb-12 mx-auto'>
-            {content.items.map((example, index) => {
+            {content.items.map((example: (typeof content.items)[number], index: number) => {
               const IconComponent = getCaseIcon(index);
               const title = example.title;
               const content = example.subtitle;
