@@ -37,13 +37,13 @@ const Health = ({ id }: { id?: string }) => {
       <div className={`-z-10 absolute inset-0 bg-rose-50`} />
 
       {/* Gradient Overlay */}
-      <div className={`-z-10 absolute inset-0 bg-gradient-to-br from-rose-50 to-pink-50 opacity-80`} />
+      <div className={`-z-10 absolute inset-0 bg-linear-to-br from-rose-50 to-pink-50 opacity-80`} />
       <Statement className='border-b-2 border-green-700/80' />
 
       <div className='relative max-w-4xl mx-auto px-4'>
         {/* Header */}
         <div className='mx-auto'>
-          <div className='relative -top-0 flex flex-col items-center h-32 overflow-hidden'>
+          <div className='relative top-0 flex flex-col items-center h-32 overflow-hidden'>
             <div className='relative -top-32'>
               <LuHeart className='text-rose-600' size={250} />
             </div>
@@ -95,7 +95,7 @@ const Health = ({ id }: { id?: string }) => {
       </article>
 
       {/* Decorative Elements */}
-      <div className='absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white to-transparent' />
+      <div className='absolute bottom-0 left-0 right-0 h-32 bg-linear-to-t from-white to-transparent' />
     </section>
   );
 };

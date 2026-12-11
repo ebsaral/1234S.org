@@ -51,7 +51,7 @@ const ContactForm = ({ className = '' }) => {
               <label className='block text-sm font-medium mb-1'>{content.form.name.label}</label>
               <input
                 type='text'
-                className='w-full rounded-lg border p-2 focus:outline-none focus:ring'
+                className='w-full rounded-lg border p-2 focus:outline-hidden focus:ring-3'
                 {...register('name', {
                   required: content.form.name.required.value,
                   minLength: { value: 2, message: content.form.name.message.value },
@@ -66,7 +66,7 @@ const ContactForm = ({ className = '' }) => {
               <input
                 type='email'
                 placeholder={content.form.email.placeholder.value}
-                className='w-full rounded-lg border p-2 focus:outline-none focus:ring'
+                className='w-full rounded-lg border p-2 focus:outline-hidden focus:ring-3'
                 {...register('email', {
                   required: content.form.email.required.value,
                   pattern: {
@@ -86,7 +86,7 @@ const ContactForm = ({ className = '' }) => {
               <input
                 type='tel'
                 placeholder='+90 5xx xxx xx xx'
-                className='w-full rounded-lg border p-2 focus:outline-none focus:ring'
+                className='w-full rounded-lg border p-2 focus:outline-hidden focus:ring-3'
                 {...register('phone', {
                   pattern: {
                     value: /^\+?(\d{1,3})?[-.\s]?(\(?\d{3}\)?[-.\s]?)?(\d[-.\s]?){6,9}\d$/,
@@ -102,7 +102,7 @@ const ContactForm = ({ className = '' }) => {
               <label className='block text-sm font-medium mb-1'>{content.form.birthday.label}</label>
               <input
                 type='date'
-                className='w-full rounded-lg border p-2 focus:outline-none focus:ring'
+                className='w-full rounded-lg border p-2 focus:outline-hidden focus:ring-3'
                 {...register('birthday')}
               />
               {errors.birthday && <p className='text-sm text-red-500 mt-1'>{errors.birthday.message}</p>}
@@ -115,7 +115,7 @@ const ContactForm = ({ className = '' }) => {
           <label className='block text-sm font-medium mb-1'>{content.form.message.label}</label>
           <textarea
             rows={4}
-            className='w-full rounded-lg border p-2 focus:outline-none focus:ring resize-none'
+            className='w-full rounded-lg border p-2 focus:outline-hidden focus:ring-3 resize-none'
             {...register('message', { required: content.form.message.required.value })}
           />
           {errors.message && <p className='text-sm text-red-500 mt-1'>{errors.message.message}</p>}

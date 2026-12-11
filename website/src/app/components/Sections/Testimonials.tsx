@@ -64,9 +64,9 @@ export default function Testimonials() {
   }, []);
 
   return (
-    <section className='relative w-full pt-20 pb-10 px-4 bg-gradient-to-br from-indigo-100 via-white to-emerald-100'>
+    <section className='relative w-full pt-20 pb-10 px-4 bg-linear-to-br from-indigo-100 via-white to-emerald-100'>
       {/* Glow background */}
-      <div className='absolute inset-0 blur-3xl opacity-30 bg-gradient-to-r from-indigo-400 via-purple-400 to-emerald-400' />
+      <div className='absolute inset-0 blur-3xl opacity-30 bg-linear-to-r from-indigo-400 via-purple-400 to-emerald-400' />
 
       <div className='relative max-w-6xl mx-auto text-center'>
         <h2 className='text-3xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-12'>{content.title}</h2>
@@ -96,7 +96,7 @@ export default function Testimonials() {
                 onClick={() => setActiveIndex(i)}
                 animate={{ scale: isActive ? 1 : 0.9, opacity: isActive ? 1 : 0.5 }}
                 transition={{ duration: 0.4 }}
-                className={`cursor-pointer flex-shrink-0 snap-center w-[85%] sm:w-[55%] lg:w-[30%] z-10`}
+                className={`cursor-pointer shrink-0 snap-center w-[85%] sm:w-[55%] lg:w-[30%] z-10`}
               >
                 <div
                   className={`relative h-full p-8 rounded-3xl border backdrop-blur-xl transition-all flex flex-col ${
@@ -137,10 +137,10 @@ export default function Testimonials() {
         </div>
         {/* Controls */}
         <div className='mt-4 flex justify-center gap-4'>
-          <button onClick={slidePrev} className='bg-white/80 hover:bg-white shadow px-4 py-2 rounded-lg'>
+          <button onClick={slidePrev} className='bg-white/80 hover:bg-white shadow-sm px-4 py-2 rounded-lg'>
             ← {content.prev}
           </button>
-          <button onClick={slideNext} className='bg-white/80 hover:bg-white shadow px-4 py-2 rounded-lg'>
+          <button onClick={slideNext} className='bg-white/80 hover:bg-white shadow-sm px-4 py-2 rounded-lg'>
             {content.next} →
           </button>
         </div>

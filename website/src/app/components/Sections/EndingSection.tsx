@@ -19,9 +19,9 @@ const EndingSection = ({ id }: { id: string }) => {
   }, [isIntersecting]);
 
   return (
-    <section id={id} ref={ref} className='-mt-10 mb-10 bg-gradient-to-b from-gray-50 to-white overflow-hidden'>
+    <section id={id} ref={ref} className='-mt-10 mb-10 bg-linear-to-b from-gray-50 to-white overflow-hidden'>
       <div className='max-w-6xl mx-auto mt-10 px-4 sm:px-6 lg:px-8'>
-        <Card className='stars-box text-center bg-gradient-to-r from-gray-900 via-slate-800 to-gray-900 text-white border-0 shadow-2xl max-w-4xl mx-auto'>
+        <Card className='stars-box text-center bg-linear-to-r from-gray-900 via-slate-800 to-gray-900 text-white border-0 shadow-2xl max-w-4xl mx-auto'>
           <div className='stars' />
 
           <CardContent className='group px-12 pt-2 pb-8'>

@@ -99,7 +99,7 @@ export default function VideoModalPlayer({
     return (
       <div
         className={`relative overflow-hidden rounded-xl shadow-lg ${
-          isShort ? 'aspect-[9/16] max-w-lg mx-auto' : 'aspect-video w-full'
+          isShort ? 'aspect-9/16 max-w-lg mx-auto' : 'aspect-video w-full'
         }`}
       >
         {!isPlayingInline ? (
@@ -137,7 +137,7 @@ export default function VideoModalPlayer({
       <div
         onClick={handleOpen}
         className={`group relative cursor-pointer overflow-hidden rounded-xl shadow-lg ${
-          isShort ? 'aspect-[9/16] max-w-lg mx-auto' : 'aspect-video w-full'
+          isShort ? 'aspect-9/16 max-w-lg mx-auto' : 'aspect-video w-full'
         }`}
       >
         <img src={displayThumbnail} alt={title} className='h-full w-full object-cover' />
@@ -161,14 +161,14 @@ export default function VideoModalPlayer({
                 e.stopPropagation();
                 requestFullscreen();
               }}
-              className='hidden md:flex h-12 px-4 items-center justify-center rounded-full bg-white/10 text-sm font-medium text-white transition-colors hover:bg-white/20 focus:outline-none'
+              className='hidden md:flex h-12 px-4 items-center justify-center rounded-full bg-white/10 text-sm font-medium text-white transition-colors hover:bg-white/20 focus:outline-hidden'
             >
               ⛶ {content.fullscreen}
             </button>
 
             <button
               onClick={handleClose}
-              className='flex h-12 w-12 items-center justify-center rounded-full bg-white/10 text-xl text-white transition-colors hover:bg-white/20 focus:outline-none'
+              className='flex h-12 w-12 items-center justify-center rounded-full bg-white/10 text-xl text-white transition-colors hover:bg-white/20 focus:outline-hidden'
               aria-label='Close modal'
             >
               ✕
@@ -185,7 +185,7 @@ export default function VideoModalPlayer({
           >
             <div
               className={`w-full overflow-hidden rounded-lg shadow-2xl ${
-                isShort ? 'aspect-[9/16] max-h-[85vh]' : 'aspect-video'
+                isShort ? 'aspect-9/16 max-h-[85vh]' : 'aspect-video'
               }`}
             >
               <iframe

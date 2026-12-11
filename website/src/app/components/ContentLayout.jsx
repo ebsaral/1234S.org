@@ -52,7 +52,10 @@ const ContentLayout = ({
       <div className={`absolute inset-0 ${getBackgroundColor()}`} />
 
       {/* Gradient Overlay */}
-      <div className={`absolute inset-0 bg-gradient-to-br ${getAccentColor()} opacity-${backgroundOpacity || '80'}`} />
+      <div
+        className={`absolute inset-0 bg-linear-to-br ${getAccentColor()}`}
+        style={{ opacity: `${backgroundOpacity || 80}%` }}
+      />
 
       {/* Content */}
       <div className='relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>

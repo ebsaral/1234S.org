@@ -27,7 +27,7 @@ const Wholeness = ({ id }: { id: string }) => {
   return (
     <section id={id} ref={ref} className='relative max-w-screen mx-auto overflow-hidden py-0'>
       {/* Decorative Elements */}
-      <div className='-z-10 absolute top-0 left-0 right-0 h-32 bg-gradient-to-b from-white to-transparent' />
+      <div className='-z-10 absolute top-0 left-0 right-0 h-32 bg-linear-to-b from-white to-transparent' />
 
       <div className='moving-bg'></div>
       <div className='moving-bg moving-bg2'></div>
@@ -35,7 +35,7 @@ const Wholeness = ({ id }: { id: string }) => {
 
       <div className='max-w-4xl mx-auto px-4'>
         <div className='mx-auto my-32 pb-1 bg-white/80 rounded-2xl'>
-          <div className='relative -top-0 flex flex-col items-center h-32 overflow-hidden'>
+          <div className='relative top-0 flex flex-col items-center h-32 overflow-hidden'>
             <div className='relative -top-32'>
               <SlGlobe className='text-blue-200' size={250} />
             </div>
@@ -79,7 +79,7 @@ const Wholeness = ({ id }: { id: string }) => {
       <ReadingSuggestion className='-mt-24 mb-24 z-10' content={content.reading.value} />
 
       {/* Decorative Elements */}
-      <div className='-z-10 absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white to-transparent' />
+      <div className='-z-10 absolute bottom-0 left-0 right-0 h-32 bg-linear-to-t from-white to-transparent' />
     </section>
   );
 };

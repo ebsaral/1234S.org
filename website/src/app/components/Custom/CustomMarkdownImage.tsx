@@ -9,7 +9,7 @@ type ImageProps = ComponentProps<'img'> & ExtraProps;
 const CustomMarkdownImage = ({ src, alt, title }: ImageProps) => {
   return (
     <figure className='mx-auto my-8 flex w-full flex-col items-center px-4 sm:px-6'>
-      <div className='relative w-full h-auto p-0 max-w-[600px] aspect-[3/2]'>
+      <div className='relative w-full h-auto p-0 max-w-[600px] aspect-3/2'>
         <Zoom>
           <Image
             className='mt-0 rounded-lg object-cover hover:scale-105 transition-all duration-300'

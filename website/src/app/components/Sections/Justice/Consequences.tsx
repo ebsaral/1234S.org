@@ -61,7 +61,7 @@ const Consequences = () => {
   }, []);
 
   return (
-    <div className='flex flex-col items-left gap-0 bg-gradient-to-br from-indigo-100 via-white to-red-100 p-4 rounded-2xl'>
+    <div className='flex flex-col items-left gap-0 bg-linear-to-br from-indigo-100 via-white to-red-100 p-4 rounded-2xl'>
       <div className='text-base px-5 my-5 text-left '>{content.consequences.title}</div>
       <div ref={ref} className='consequences'>
         <div className='header row '>

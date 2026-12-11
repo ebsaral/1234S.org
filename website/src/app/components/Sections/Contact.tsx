@@ -13,7 +13,7 @@ const Contact = () => {
 
   return (
     <section id={id} className='relative max-w-screen mx-auto overflow-hidden bg-blue-500 pb-6'>
-      <div className={`absolute inset-0 bg-gradient-to-br from-blue-500 to-blue-200 opacity-80'}`} />
+      <div className={`absolute inset-0 bg-linear-to-br from-blue-500 to-blue-200 opacity-80`} />
 
       <div className='max-w-4xl mx-auto px-4'>
         <div className='relative mx-auto mt-16 pb-1 rounded-2xl text-center'>
@@ -23,9 +23,7 @@ const Contact = () => {
             <LuFileHeart className='text-blue-600' size={40} />
           </div>
 
-          <h2
-            className={`text-3xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-5 leading-tight overflow-ellipsis`}
-          >
+          <h2 className={`text-3xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-5 leading-tight text-ellipsis`}>
             {content.title}
           </h2>
 

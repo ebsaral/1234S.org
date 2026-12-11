@@ -34,11 +34,11 @@ const Home = () => {
           <div className='stars' />
           <AnimatedLogo />
 
-          <h1 className='text-xl sm:text-2xl lg:text-3xl font-bold leading-tight overflow-ellipsis text-white px-6'>
+          <h1 className='text-xl sm:text-2xl lg:text-3xl font-bold leading-tight text-ellipsis text-white px-6'>
             {content.title}
           </h1>
 
-          <article className='max-w-5xl mx-auto mt-12 mb-12 text-base text-center leading-relaxed home-intro !px-6 sm:!px-6 md:!px-6 lg:!px-16'>
+          <article className='max-w-5xl mx-auto mt-12 mb-12 text-base text-center leading-relaxed home-intro px-6! sm:px-6! md:px-6! lg:px-16!'>
             <MarkdownRenderer>{content.description.value}</MarkdownRenderer>
           </article>
 

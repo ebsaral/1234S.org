@@ -46,9 +46,7 @@ const BlogPost = ({
   if (!item) {
     return (
       <section id={id} className='relative max-w-screen mx-auto overflow-hidden px-4 py-16 bg-gray-500'>
-        <div
-          className={`z-10 absolute inset-0 top-0 h-[70px] bg-gradient-to-br from-gray-800 to-gray-500 opacity-80'}`}
-        />
+        <div className={`z-10 absolute inset-0 top-0 h-[70px] bg-linear-to-br from-gray-800 to-gray-500 opacity-80`} />
         <p className='font-medium text-center text-lg mt-16 text-gray-100'>{content.notFound}</p>
         <p className='font-medium text-center text-lg mt-16 text-gray-100'>
           <Link
@@ -70,9 +68,9 @@ const BlogPost = ({
         <Title title={item.metadata.title + ' - ' + metadata.title.value} />
         <section id={id} className='relative max-w-screen mx-auto overflow-hidden px-4 py-16 bg-gray-50'>
           <div
-            className={`z-10 absolute inset-0 top-0 h-[70px] bg-gradient-to-br from-gray-800 to-gray-500 opacity-80'}`}
+            className={`z-10 absolute inset-0 top-0 h-[70px] bg-linear-to-br from-gray-800 to-gray-500 opacity-80`}
           />
-          <div className={`z-0 absolute inset-0 bg-gradient-to-br from-gray-100 to-gray-50 opacity-80'}`} />
+          <div className={`z-0 absolute inset-0 bg-linear-to-br from-gray-100 to-gray-50 opacity-80`} />
           <div className='relative z-10 max-w-2xl mx-auto mt-10 flex items-start justify-start sm:-left-8'>
             <Link
               className='group text-gray-800'
@@ -161,7 +159,7 @@ const BlogPost = ({
                     href={getLocalizedUrl(`/blog/${prevItem.metadata.slug}`, locale)}
                     prefetch={true}
                   >
-                    <div className='relative mx-auto w-[250px] aspect-[3/2] my-4'>
+                    <div className='relative mx-auto w-[250px] aspect-3/2 my-4'>
                       <FaAnglesLeft
                         title={content.labels.prev.value}
                         className='absolute -left-8 top-1/2 icon animate-slide-to-left'
@@ -189,7 +187,7 @@ const BlogPost = ({
                     href={getLocalizedUrl(`/blog/${nextItem.metadata.slug}`, locale)}
                     prefetch={true}
                   >
-                    <div className='relative mx-auto w-[250px] aspect-[3/2] my-4'>
+                    <div className='relative mx-auto w-[250px] aspect-3/2 my-4'>
                       <Image
                         className='rounded-lg object-cover group-hover:scale-105 transition-all duration-300'
                         src={nextItem.metadata.image}

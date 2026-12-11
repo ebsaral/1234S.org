@@ -51,7 +51,7 @@ const Hero = () => {
       />
 
       {/* Gradient Overlay */}
-      <div className='absolute inset-0 bg-gradient-to-b from-black/30 via-black/50 to-black/70' />
+      <div className='absolute inset-0 bg-linear-to-b from-black/30 via-black/50 to-black/70' />
 
       {/* Content */}
       <div className='relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center'>
@@ -71,7 +71,7 @@ const Hero = () => {
 
           {/* Main Title with generous spacing */}
           <h1 className='text-5xl sm:text-7xl font-bold text-white mb-12 leading-tight'>
-            <span className='mb-6 bg-gradient-to-r via-rose-500 to-green-600 from-blue-500 bg-clip-text text-transparent'>
+            <span className='mb-6 bg-linear-to-r via-rose-500 to-green-600 from-blue-500 bg-clip-text text-transparent'>
               {content.title}
             </span>
           </h1>
@@ -92,7 +92,7 @@ const Hero = () => {
       </div>
 
       {/* Decorative Elements */}
-      <div className='absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-white to-transparent' />
+      <div className='absolute bottom-0 left-0 w-full h-32 bg-linear-to-t from-white to-transparent' />
     </section>
   );
 };

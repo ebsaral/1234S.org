@@ -32,7 +32,7 @@ const AccordionItem = forwardRef<HTMLDivElement, Props>(function AccordionItem(
       <div
         className={`rounded-2xl border transition-all ${
           isOpen ? 'border-indigo-500/40 shadow-[0_0_30px_-12px_rgba(99,102,241,0.5)] mr-4 sm:mr-0' : 'border-white/10'
-        } bg-white/5 backdrop-blur`}
+        } bg-white/5 backdrop-blur-sm`}
       >
         <h3>
           <button
@@ -42,7 +42,7 @@ const AccordionItem = forwardRef<HTMLDivElement, Props>(function AccordionItem(
             aria-controls={panelId}
             onClick={onToggle}
             onKeyDown={onKeyDown}
-            className='flex w-full items-center justify-between gap-4 px-4 sm:px-6 pt-4 text-left text-base sm:text-lg font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-2xl'
+            className='flex w-full items-center justify-between gap-4 px-4 sm:px-6 pt-4 text-left text-base sm:text-lg font-medium focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-2xl'
           >
             <div className='inline-flex gap-1'>
               {index && index + ')'}

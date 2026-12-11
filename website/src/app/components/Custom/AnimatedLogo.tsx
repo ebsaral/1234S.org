@@ -38,13 +38,13 @@ const AnimatedLogo = () => {
 
   const getOrbitOnCircleAnimation = () => {
     if (screenSize == ScreenSize.sm) {
-      return 'animate-orbitOnCircle1';
+      return 'animate-orbit-on-circle-1';
     } else if (screenSize == ScreenSize.md || screenSize == ScreenSize.lg) {
-      return 'animate-orbitOnCircle2';
+      return 'animate-orbit-on-circle-2';
     } else if (screenSize == ScreenSize.xl || screenSize == ScreenSize['2xl']) {
-      return 'animate-orbitOnCircle3';
+      return 'animate-orbit-on-circle-3';
     }
-    return 'animate-orbitOnCircle3';
+    return 'animate-orbit-on-circle-3';
   };
   return (
     <div
@@ -70,20 +70,20 @@ const AnimatedLogo = () => {
       {/* Orbit container */}
       <div className='absolute inset-0 flex items-center justify-center'>
         {/* Dot 1 */}
-        <span className='absolute w-3 h-3 rounded-full bg-cyan-400 blur-sm animate-orbitSlow animate-glow' />
-        <span className='absolute w-2 h-2 rounded-full bg-blue-500 blur-sm animate-orbitMid animate-glow' />
-        <span className='absolute w-4 h-4 rounded-full bg-orange-400 blur-sm animate-orbitFast animate-glow' />
-        <span className='absolute w-2 h-2 rounded-full bg-yellow-400 blur-sm animate-orbitSlow animate-glow' />
+        <span className='absolute w-3 h-3 rounded-full bg-cyan-400 blur-xs animate-orbit-slow animate-glow' />
+        <span className='absolute w-2 h-2 rounded-full bg-blue-500 blur-xs animate-orbit-mid animate-glow' />
+        <span className='absolute w-4 h-4 rounded-full bg-orange-400 blur-xs animate-orbit-fast animate-glow' />
+        <span className='absolute w-2 h-2 rounded-full bg-yellow-400 blur-xs animate-orbit-slow animate-glow' />
         <span
           className='
-        absolute w-2.5 h-2.5 rounded-full bg-green-400 blur-sm
-        animate-orbitMid animate-glow
+        absolute w-2.5 h-2.5 rounded-full bg-green-400 blur-xs
+        animate-orbit-mid animate-glow
         [animation-delay:-2s]
       '
         />
         <span
           className={`
-        absolute w-2 h-2 rounded-full bg-indigo-400 blur-sm
+        absolute w-2 h-2 rounded-full bg-indigo-400 blur-xs
         ${getOrbitOnCircleAnimation()} animate-glow
         [animation-delay:-1s]
       `}

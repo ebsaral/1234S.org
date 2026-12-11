@@ -72,10 +72,10 @@ const Blog = ({ posts }: { posts: Post[] }) => {
         <Title title={metadata.title.value} />
         <section
           id={id}
-          className='relative max-w-screen mx-auto overflow-hidden px-4 py-16 bg-gradient-to-br from-gray-400 to-green-100'
+          className='relative max-w-screen mx-auto overflow-hidden px-4 py-16 bg-linear-to-br from-gray-400 to-green-100'
         >
           <div
-            className={`z-10 absolute inset-0 top-0 h-[70px] bg-gradient-to-br from-gray-800 to-gray-500 opacity-80'}`}
+            className={`z-10 absolute inset-0 top-0 h-[70px] bg-linear-to-br from-gray-800 to-gray-500 opacity-80`}
           />
           <article className='prose-custom-all max-w-4xl mx-auto text-gray-900 [&_p:last-child]:font-medium'>
             <div className='relative mx-auto mb-8 pb-1 rounded-2xl text-center'>
@@ -101,7 +101,7 @@ const Blog = ({ posts }: { posts: Post[] }) => {
                   title={item.metadata.title}
                   className='relative group flex flex-col md:flex-row w-full gap-6 md:gap-14 items-center md:items-start bg-gray-100/90 hover:bg-gray-100 active:bg-gray-100 p-8 md:pb-16 rounded-lg'
                 >
-                  <div className='absolute z-10 bg-gray-900 transition-all transform duration-700 w-12 h-12 flex items-center justify-center -top-6 left-1/2 -translate-x-1/2 text-sm sm:text-lg text-gray-100 p-2 border-[2px] border-gray-100 rounded-full'>
+                  <div className='absolute z-10 bg-gray-900 transition-all transform duration-700 w-12 h-12 flex items-center justify-center -top-6 left-1/2 -translate-x-1/2 text-sm sm:text-lg text-gray-100 p-2 border-2 border-gray-100 rounded-full'>
                     {item.metadata.order}
                   </div>
                   <Image
@@ -118,7 +118,7 @@ const Blog = ({ posts }: { posts: Post[] }) => {
                     alt={item.metadata.title}
                   />
                   <div className='relative mt-4 lg:mt-6 sm:h-full flex flex-col gap-5 items-center sm:items-start'>
-                    <h3 className='font-bold text-xl sm:text-4xl text-center sm:text-left !leading-[1.4] md:-mt-3'>
+                    <h3 className='font-bold text-xl sm:text-4xl text-center sm:text-left leading-[1.4]! md:-mt-3'>
                       {item.metadata.title}
                     </h3>
 

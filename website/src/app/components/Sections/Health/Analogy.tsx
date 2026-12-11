@@ -30,7 +30,7 @@ const Analogy = ({ className }: { className?: string }) => {
   return (
     <div className={`mx-auto grid gap-8 space-y-8 ${className}`}>
       {/* Organ-Action-Consequence Analogy Box */}
-      <Card className='bg-gradient-to-br from-rose-50 to-pink-100 border-0 shadow-xl text-rose-700'>
+      <Card className='bg-linear-to-br from-rose-50 to-pink-100 border-0 shadow-xl text-rose-700'>
         <CardContent className='p-8'>
           <h3 className='relative text-2xl font-bold mb-8 flex items-center gap-3'>
             <LuStethoscope className='absolute -left-12 rotate-12' size={45} />
@@ -43,11 +43,11 @@ const Analogy = ({ className }: { className?: string }) => {
             </blockquote>
             <ul className='-ml-4 sm:ml-0 space-y-5 text-gray-900'>
               <li className='flex items-start gap-4'>
-                <PiSmileyFill className='text-emerald-700 mt-1 flex-shrink-0' size={36} />
+                <PiSmileyFill className='text-emerald-700 mt-1 shrink-0' size={36} />
                 <span>{content.analogy.items[0]}</span>
               </li>
               <li className='flex items-start gap-4'>
-                <PiWarningFill className='text-yellow-700 mt-1 flex-shrink-0' size={36} />
+                <PiWarningFill className='text-yellow-700 mt-1 shrink-0' size={36} />
                 <span>{content.analogy.items[1]}</span>
               </li>
             </ul>
@@ -63,10 +63,10 @@ const Analogy = ({ className }: { className?: string }) => {
               const content = example;
 
               return (
-                <Card key={index} className='bg-white/60 backdrop-blur-sm shadow-xl border-0'>
+                <Card key={index} className='bg-white/60 backdrop-blur-xs shadow-xl border-0'>
                   <CardContent className='p-8 group'>
                     <div className='flex flex-col items-center gap-6 whitespace-pre-line'>
-                      <div className='flex items-center justify-center w-12 h-12 rounded-full bg-rose-700 flex-shrink-0 group-hover:scale-110 transition-all duration-300 shadow-lg'>
+                      <div className='flex items-center justify-center w-12 h-12 rounded-full bg-rose-700 shrink-0 group-hover:scale-110 transition-all duration-300 shadow-lg'>
                         <IconComponent className='text-white' size={24} />
                       </div>
                       <div className='flex-1 text-left'>

@@ -46,7 +46,7 @@ const Digit = memo(function Digit({ value }: DigitProps) {
   }, [value]);
 
   return (
-    <div className='perspective-[800px]'>
+    <div className='perspective-midrange'>
       <AnimatePresence mode='popLayout'>
         <motion.div
           key={value}
@@ -61,7 +61,7 @@ const Digit = memo(function Digit({ value }: DigitProps) {
                      w-6 
                      h-6 
                      rounded-xl 
-                     bg-gradient-to-b from-zinc-800 to-black 
+                     bg-linear-to-b from-zinc-800 to-black
                      text-white 
                      text-sm 
                      shadow-lg 

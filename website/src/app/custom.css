@@ -1,8 +1,4 @@
-@config "../../tailwind.config.ts";
 /* Custom styles for Logical Spirituality app */
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
 
 .stars-box {
   background: linear-gradient(to bottom, #0b0b2b, #1b2735 70%, #090a0f);
@@ -165,12 +161,14 @@
   }
 }
 
-.link-underline a {
-  @apply underline;
-}
+@layer components {
+  .link-underline a {
+    @apply underline;
+  }
 
-.link-underline a:hover {
-  @apply no-underline;
+  .link-underline a:hover {
+    @apply no-underline;
+  }
 }
 
 .lines-box {

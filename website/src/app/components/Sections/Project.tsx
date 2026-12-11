@@ -66,12 +66,12 @@ const Project = () => {
           </div>
 
           <div
-            className={`text-3xl sm:text-5xl lg:text-6xl font-thin text-emerald-700 leading-tight overflow-ellipsis mb-0 sm:mb-8`}
+            className={`text-3xl sm:text-5xl lg:text-6xl font-thin text-emerald-700 leading-tight text-ellipsis mb-0 sm:mb-8`}
           >
             {content.subtitle.value}
           </div>
 
-          <h2 className={`text-3xl sm:text-5xl lg:text-6xl font-bold text-emerald-700 leading-tight overflow-ellipsis`}>
+          <h2 className={`text-3xl sm:text-5xl lg:text-6xl font-bold text-emerald-700 leading-tight text-ellipsis`}>
             {content.title.value}
           </h2>
         </div>
@@ -105,7 +105,7 @@ const Project = () => {
                   }}
                   data-index={index}
                   style={{ willChange: 'transform' }}
-                  className={`group bg-purple-100/50 backdrop-blur-sm shadow-xl border-0 bg-gradient-to-br sm:bg-gradient-to-b from-purple-100/60 to-emerald-100/60  relative transform transition-all duration-700 ease-out transform-origin-center ${
+                  className={`group bg-purple-100/50 backdrop-blur-xs shadow-xl border-0 bg-linear-to-br sm:bg-linear-to-b from-purple-100/60 to-emerald-100/60  relative transform transition-all duration-700 ease-out transform-origin-center ${
                     visibleItems[index] ? 'scale-100 translate-y-0' : 'scale-90 translate-y-4'
                   }`}
                 >

@@ -167,7 +167,7 @@ const Header = ({ postCount }) => {
           >
             <Image
               ref={ref}
-              className='flex-none ml-[10px] mr-[15px] mt-[2px] mb-[2px] group-hover:ml-[8px] group-hover:mr-[13px] group-hover:mt-[0] group-hover:mb-[0] group-hover:size-[34px] rounded-md'
+              className='flex-none ml-[10px] mr-[15px] mt-[2px] mb-[2px] group-hover:ml-[8px] group-hover:mr-[13px] group-hover:mt-0 group-hover:mb-0 group-hover:size-[34px] rounded-md'
               src='/logos/logo-bg-transparent.png'
               title={content.home.text.value}
               alt={content.home.text.value + ' header logo'}

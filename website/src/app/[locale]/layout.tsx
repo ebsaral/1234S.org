@@ -20,8 +20,6 @@ import Header from '@/app/components/Header';
 
 import { getAllPosts } from '@/app/lib/posts';
 import { availableLocales } from '../../../helpers';
-import '../App.css';
-import '../custom.css';
 import { MenuProvider } from '../hooks/useMenu';
 
 export { generateStaticParams };

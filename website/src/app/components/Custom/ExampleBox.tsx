@@ -19,7 +19,7 @@ export default function ExampleBox({
       {/* Tooltip */}
       <Tooltip
         id='tooltip'
-        className='!bg-gray-900 !text-gray-50 font-medium p-2 rounded-md shadow-lg max-w-xs !opacity-100 z-20'
+        className='bg-gray-900! text-gray-50! font-medium p-2 rounded-md shadow-lg max-w-xs opacity-100! z-20'
       />
       <div className='absolute -left-2 -top-2 flex items-center justify-center w-10 h-10 aspect-square p-2 bg-emerald-200 rounded-full'>
         <FcInfo className='w-full h-full' />

@@ -30,7 +30,7 @@ const TeamMember = ({ member, index = 0 }) => {
 
   return (
     <Card
-      className={`bg-white/90 backdrop-blur-sm shadow-xl border-0 flex flex-col justify-start items-center pt-6 pb-3 px-4 ${hasDescription && 'col-span-1 md:col-span-2'}`}
+      className={`bg-white/90 backdrop-blur-xs shadow-xl border-0 flex flex-col justify-start items-center pt-6 pb-3 px-4 ${hasDescription && 'col-span-1 md:col-span-2'}`}
     >
       <Tooltip id='tooltip' className='max-w-80' />
       <div

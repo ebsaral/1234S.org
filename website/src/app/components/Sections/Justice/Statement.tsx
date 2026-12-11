@@ -18,7 +18,7 @@ const Statement = ({ className }: { className?: string }) => {
         <LuSun
           className='
           absolute
-          -top-[120px] -left-24
+          top-[-120px] -left-24
           z-20
           w-36 h-36
           text-yellow-400
@@ -31,7 +31,7 @@ const Statement = ({ className }: { className?: string }) => {
         <LuTreePine
           className='
           absolute
-          -bottom-[25px] right-[4px]
+          bottom-[-25px] right-[4px]
           w-28 h-28
           text-green-700
           opacity-80

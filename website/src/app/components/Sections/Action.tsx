@@ -57,7 +57,7 @@ const Action = () => {
     <>
       {content.UNComplaint && (
         <div className='flex flex-row items-start justify-center gap-2 sm:gap-4 text-rose-700 w-full md:px-4'>
-          <div className='mt-7 flex items-start justify-start flex-shrink-0'>
+          <div className='mt-7 flex items-start justify-start shrink-0'>
             <FaFileAlt size={24} />
           </div>
           <article className='prose-custom-all text-left w-full'>
@@ -68,7 +68,7 @@ const Action = () => {
 
       {content.yargitayComplaint && (
         <div className='flex flex-row items-start justify-center gap-2 sm:gap-4 text-rose-700 w-full md:px-4'>
-          <div className='mt-7 flex items-start flex-shrink-0'>
+          <div className='mt-7 flex items-start shrink-0'>
             <FaFileAlt size={24} />
           </div>
           <article className='prose-custom-all text-left w-full'>
@@ -92,10 +92,10 @@ const Action = () => {
             />
           </div>
 
-          <h2 className={`text-3xl sm:text-5xl lg:text-6xl font-bold text-rose-700 leading-tight overflow-ellipsis`}>
+          <h2 className={`text-3xl sm:text-5xl lg:text-6xl font-bold text-rose-700 leading-tight text-ellipsis`}>
             {content.title}
           </h2>
-          <div className='mx-auto mt-10 text-lg sm:text-xl lg:text-2xl !text-rose-700 leading-relaxed text-left'>
+          <div className='mx-auto mt-10 text-lg sm:text-xl lg:text-2xl text-rose-700! leading-relaxed text-left'>
             <article className='prose-custom-all text-left w-full'></article>
             <MarkdownRenderer>{content.subtitle.value}</MarkdownRenderer>
           </div>
@@ -130,7 +130,7 @@ const Action = () => {
                     }}
                     data-index={index}
                     style={{ willChange: 'transform' }}
-                    className={`group bg-purple-100/50 backdrop-blur-sm shadow-xl border-0 bg-gradient-to-br sm:bg-gradient-to-b from-purple-100/60 to-black-100/60 relative transform transition-all duration-700 ease-out transform-origin-center ${
+                    className={`group bg-purple-100/50 backdrop-blur-xs shadow-xl border-0 bg-linear-to-br sm:bg-linear-to-b from-purple-100/60 to-black-100/60 relative transform transition-all duration-700 ease-out transform-origin-center ${
                       visibleItems[index] ? 'scale-100 translate-y-0' : 'scale-90 translate-y-4'
                     }`}
                   >
@@ -149,7 +149,7 @@ const Action = () => {
                         </h3>
 
                         <div className={`text-left sm:text-center italic text-sm mt-4 `}>{status.text}</div>
-                        <article className='prose-custom-all mt-[-12] text-left [&_ul]:list-disc [&_li]:-mt-3'>
+                        <article className='prose-custom-all mt-[-12px] text-left [&_ul]:list-disc [&_li]:-mt-3'>
                           <MarkdownRenderer>{subtitle.value}</MarkdownRenderer>
                         </article>
                       </div>
@@ -171,14 +171,14 @@ const Action = () => {
           }}
           data-index={content.items.length}
           style={{ willChange: 'transform' }}
-          className={`group bg-purple-100/50 backdrop-blur-sm shadow-xl border-0 bg-gradient-to-br sm:bg-gradient-to-b from-white to-purple-100/60 relative transform transition-all duration-700 ease-out transform-origin-center ${
+          className={`group bg-purple-100/50 backdrop-blur-xs shadow-xl border-0 bg-linear-to-br sm:bg-linear-to-b from-white to-purple-100/60 relative transform transition-all duration-700 ease-out transform-origin-center ${
             visibleItems[content.items.length] ? 'scale-100 translate-y-0' : 'scale-90 translate-y-4'
           }`}
         >
           <CardContent className='p-8 flex flex-col sm:items-center gap-4 whitespace-pre-line'>
             <div className='col-span-6'>
               <div className='flex items-center justify-center text-xl font-bold text-rose-700 mb-8 mt-[-5]'>
-                <GiLifeSupport className='text-rose-700 transition-all animate-softGlow' size={80} />
+                <GiLifeSupport className='text-rose-700 transition-all animate-soft-glow' size={80} />
               </div>
               <article className='prose-custom-all text-left'>
                 <MarkdownRenderer>{content.support.value}</MarkdownRenderer>

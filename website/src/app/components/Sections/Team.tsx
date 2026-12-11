@@ -15,15 +15,12 @@ const Team = () => {
   const content = useIntlayer(`${sectionKey}-section`);
 
   return (
-    <section
-      id={id}
-      className='relative max-w-screen mx-auto overflow-hidden bg-gradient-to-b from-gray-50 to-gray-200'
-    >
+    <section id={id} className='relative max-w-screen mx-auto overflow-hidden bg-linear-to-b from-gray-50 to-gray-200'>
       <div className='max-w-4xl mx-auto px-4'>
         <div className='relative mx-auto mt-8 mb-12 pb-1 rounded-2xl text-center'>
           <CustomFlower />
 
-          <h2 className={`text-3xl sm:text-5xl lg:text-6xl font-bold text-gray-900  leading-tight overflow-ellipsis`}>
+          <h2 className={`text-3xl sm:text-5xl lg:text-6xl font-bold text-gray-900  leading-tight text-ellipsis`}>
             {content.title}
           </h2>
         </div>
@@ -71,7 +68,7 @@ const Team = () => {
 
         <Link
           href={content.cofounder.href.value}
-          className='relative z-10 inline-flex items-center justify-center rounded-full bg-white px-7 py-3 text-lg font-semibold text-blue-950 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:bg-purple-100 hover:shadow-xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-white/50 active:translate-y-0 active:scale-95 w-fit mt-6 mb-16'
+          className='relative z-10 inline-flex items-center justify-center rounded-full bg-white px-7 py-3 text-lg font-semibold text-blue-950 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:bg-purple-100 hover:shadow-xl focus-visible:outline-hidden focus-visible:ring-4 focus-visible:ring-white/50 active:translate-y-0 active:scale-95 w-fit mt-6 mb-16'
         >
           <div className='max-w-4xl mx-auto text-center'>{content.cofounder.label}</div>
         </Link>

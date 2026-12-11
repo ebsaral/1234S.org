@@ -125,7 +125,7 @@ export default function PublicFileExplorer() {
 
   if (!isMounted || isLoading) {
     return (
-      <div className='relative w-full mx-auto overflow-hidden px-2 sm:px-4 py-16 bg-gradient-to-br from-gray-400 to-green-100. min-h-screen text-sm text-slate-500 animate-pulse'>
+      <div className='relative w-full mx-auto overflow-hidden px-2 sm:px-4 py-16 bg-linear-to-br from-gray-400 to-green-100 min-h-screen text-sm text-slate-500 animate-pulse'>
         <div className='max-w-4xl mx-auto mt-4 sm:mt-16 px-3 sm:px-4 py-3 bg-slate-50 border-b border-slate-200 flex justify-between items-center rounded-t-lg'>
           {content.loading}
         </div>
@@ -135,7 +135,7 @@ export default function PublicFileExplorer() {
 
   if (error) {
     return (
-      <div className='relative w-full mx-auto overflow-hidden px-2 sm:px-4 py-16 bg-gradient-to-br from-gray-400 to-green-100. min-h-screen p-4 text-sm text-red-600 bg-red-50 rounded-md border border-red-200'>
+      <div className='relative w-full mx-auto overflow-hidden px-2 sm:px-4 py-16 bg-linear-to-br from-gray-400 to-green-100 min-h-screen p-4 text-sm text-red-600 bg-red-50 rounded-md border border-red-200'>
         <div className='max-w-4xl mx-auto'> {error}</div>
       </div>
     );
@@ -146,14 +146,14 @@ export default function PublicFileExplorer() {
       <main>
         <Title title={metadata.title.value} />
 
-        <div className='relative w-full mx-auto overflow-hidden px-2 sm:px-4 py-16 bg-gradient-to-br from-gray-400 to-green-100. min-h-screen'>
+        <div className='relative w-full mx-auto overflow-hidden px-2 sm:px-4 py-16 bg-linear-to-br from-gray-400 to-green-100 min-h-screen'>
           <div className='max-w-4xl mx-auto mt-4 sm:mt-16 px-3 sm:px-4 py-3 bg-slate-50 border-b border-slate-200 flex justify-between items-center rounded-t-lg'>
             <h2 className='text-sm font-semibold text-slate-800'>{content.title}</h2>
             <span className='text-xs text-slate-500 font-mono'>
               <span className='hidden sm:inline'>{content.columnsHeader}</span>
             </span>
           </div>
-          <div className='max-w-4xl mx-auto p-2 sm:p-4 overflow-y-auto max-h-[70vh] sm:max-h-[500px] bg-white/90 backdrop-blur-sm rounded-b-lg shadow-sm'>
+          <div className='max-w-4xl mx-auto p-2 sm:p-4 overflow-y-auto max-h-[70vh] sm:max-h-[500px] bg-white/90 backdrop-blur-xs rounded-b-lg shadow-xs'>
             {data.length === 0 ? (
               <p className='text-sm text-slate-400 text-center py-4'>{content.empty}</p>
             ) : (
