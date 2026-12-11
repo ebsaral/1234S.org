@@ -51,7 +51,7 @@ const AnimatedLogo = () => {
       className={`relative inline-flex items-center justify-center caret-transparent`}
       style={{ minHeight: MAX_SIZE + IMG_MARGIN }}
     >
-      <div className='absolute inset-0 rounded-full bg-blue-950 blur-3xl opacity-60 animate-[pulse_3s_ease-in-out_infinite] p-50' />
+      <div className='absolute inset-0 rounded-full bg-blue-950 blur-3xl opacity-60 animate-[pulse_3s_ease-in-out_infinite]' />
       {screenSize != ScreenSize.z && (
         <div className='m-10 intro-zoom-spin relative' style={{ width: logoSize, height: logoSize }}>
           {/* RIPPLE RING */}
