@@ -95,7 +95,7 @@ const Action = () => {
           <h2 className={`text-3xl sm:text-5xl lg:text-6xl font-bold text-rose-700 leading-tight text-ellipsis`}>
             {content.title}
           </h2>
-          <div className='mx-auto mt-10 text-lg sm:text-xl lg:text-2xl text-rose-700! leading-relaxed text-left'>
+          <div className='max-w-4xl mx-auto mt-10 text-rose-700! leading-relaxed text-left'>
             <article className='prose-custom-all text-left w-full'></article>
             <MarkdownRenderer>{content.subtitle.value}</MarkdownRenderer>
           </div>
