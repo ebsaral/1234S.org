@@ -1,0 +1,83 @@
+{
+  "request": {
+    "url": "https://ihbar.ng112.gov.tr/api/case",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "accept-language": "en-US,en;q=0.9",
+      "authorization": "Bearer MDMyYmI4NmUzMjA3MjUxOTY4YTNiYmUxNjVlMjNhY2Q6b0trQkNGMmhYVmxZbTJyNW9OVitiYThUVDh0azR0MVJyaURlRHhpUDRFOFlzYzEwM1dLempXelg1QlJSNTlSUE14cVY1SWo4QVBiOFZYN3Q1MTg2OTNoMjRZNktRRDMwT1p4L0s4emlESWNWdVEyTm1KRkRKSnNWNngwQWxZa1IrWHFFTW5CV3U2a3pOUFBiZC9rN1hGZkZyTDZCT1g1TFFoZXMxU0RZL3FlYktCZWJGaVZjbUlpanh3WlVsTFJ0dTdDUzFNVVhKaWNNZ3FINElXMzZHaVBDWnd4YmY4RjI5S0UxYXpjNklScG9FbGZDVHdrbHQ4NG5yOHZSbnVKdHZReVRBekREdk1td3AvZE1hakp1QkNSWk81WTlKa2duMDVDampwaXVGU1Y0QVRvZXFMNDRkQk94bWxjdm4wTzhuL251Mm5XbFVjdlpoZjY1cnhIWk9ITnB3K3RTMWRNamVqSEJYV1dGZFdHdHo4aHdiS3ZNbnQxMXNPS08vc1RBL0FlUm9qYy9lUFpLNjZNTWloQU1mYTJ4RURLWVdIM2ZDMVlQd2dRSGUvVT0",
+      "content-type": "application/json",
+      "x-csrf-token": "",
+      "cookie": "NEXT_LOCALE=tr; citrix_ns_id=AAo7gBEdazv5dmYAAAAAADu25Aamdz9EN1b2OxSqiKePZ3PBsT009J9prXuUIat4Ow==; session=MDMyYmI4NmUzMjA3MjUxOTY4YTNiYmUxNjVlMjNhY2Q6b0trQkNGMmhYVmxZbTJyNW9OVitiYThUVDh0azR0MVJyaURlRHhpUDRFOFlzYzEwM1dLempXelg1QlJSNTlSUE14cVY1SWo4QVBiOFZYN3Q1MTg2OTNoMjRZNktRRDMwT1p4L0s4emlESWNWdVEyTm1KRkRKSnNWNngwQWxZa1IrWHFFTW5CV3U2a3pOUFBiZC9rN1hGZkZyTDZCT1g1TFFoZXMxU0RZL3FlYktCZWJGaVZjbUlpanh3WlVsTFJ0dTdDUzFNVVhKaWNNZ3FINElXMzZHaVBDWnd4YmY4RjI5S0UxYXpjNklScG9FbGZDVHdrbHQ4NG5yOHZSbnVKdHZReVRBekREdk1td3AvZE1hakp1QkNSWk81WTlKa2duMDVDampwaXVGU1Y0QVRvZXFMNDRkQk94bWxjdm4wTzhuL251Mm5XbFVjdlpoZjY1cnhIWk9ITnB3K3RTMWRNamVqSEJYV1dGZFdHdHo4aHdiS3ZNbnQxMXNPS08vc1RBL0FlUm9qYy9lUFpLNjZNTWloQU1mYTJ4RURLWVdIM2ZDMVlQd2dRSGUvVT0; citrix_ns_id=AAo7gBEdazv5dmYAAAAAADu25Aamdz9EN1b2OxSqiKePZ3PBsT009J9prXuUIat4Ow==zSAdaw==cUCpGGu72GNesmoHkQyXn4MAU_E=; citrix_ns_id_.ng112.gov.tr_%2F_wlf=AAAAAAV2zCuBvObTTRo-SqkGUVyLvtgmAxcpyaV1M3ie9LMuJj1m8nvlStp2ocruewn6Ik0r_JKE-6mN7TJkmZUIUTWJ&; citrix_ns_id_.ng112.gov.tr_%2F_wat=AAAAAAUuOBpfGsz3tLbgGr2HKyXOh0MdLrjF1cudflrlTZzD_VlnsgOSwLg8fSPRCGlnvj8Goq7aPXIfGxn7bVU6COKq&",
+      "Referer": "https://ihbar.ng112.gov.tr/ihbar-olustur/kisisel-bilgiler"
+    },
+    "body": {
+      "incidentForm": {
+        "cityId": 61,
+        "cityName": "TRABZON",
+        "cityLat": 41.003558,
+        "cityLong": 39.724114,
+        "districtId": 1548,
+        "districtName": "OF",
+        "districtLat": 40.943445,
+        "neighboorId": 56899,
+        "neighboorName": "SULAKLI MAH.",
+        "neighboorLat": 40.948036,
+        "neighboorLong": 40.268112,
+        "streetId": 61002738,
+        "streetName": "SULTAN MURAT SK.",
+        "streetLat": 40.942759,
+        "streetLong": 40.269014999999996,
+        "doorId": 6139453,
+        "doorName": "2",
+        "doorLat": 40.94412102,
+        "doorLong": 40.26716388,
+        "description": "BÜYÜK TEKNOLOJİ ŞİRKETLERİ VE BAĞLANTILI OLABİLECEĞİ İLERİ SÜRÜLEN KİŞİ VEYA YAPILARIN, İNSAN BEDENİNİ, ZİHİNSEL VE FİZİKSEL BÜTÜNLÜĞÜNÜ, ÖZEL HAYATINI VE KİŞİSEL VERİLERİNİ HEDEF ALDIĞI İDDİA EDİLEN EYLEMLER HAKKINDA İHBARDA BULUNUYORUM. DENEYİMLERİMİ https://www.1234s.org ADRESİNDE VE https://www.1234s.org/tr/blog/buyuk-teknoloji-sirketlerinin-tecavuz-vakasi ADRESİNDEKİ MAKALEMDE ANLATTIM. TEKNOLOJİ ŞİRKETLERİNİN ALTYAPILARIYLA BAĞLANTILI OLABİLECEĞİ ÖNE SÜRÜLEN MÜDAHALELERİN ARAŞTIRILMASINI TALEP EDİYORUM. İDDİALARIM RIZA DIŞI BİYOLOJİK VEYA ELEKTRONİK MÜDAHALELERİ, BİYOMETRİK VE FİZYOLOJİK VERİLERİN ELDE EDİLMESİNİ VE FİZİKSEL TEPKİLERİN TEKNOLOJİK SİSTEMLERLE KONTROLÜNÜ KAPSAMAKTADIR. BİYOLOJİK MÜDAHALELERLE BAĞLANTILI OLAN ASIL YAPI HENÜZ TARAFIMCA TESPİT EDİLEMEMİŞTİR. MAĞDURİYETLERİM ARASINDA ANLIK VÜCUT AĞRILARI, İSTEMSİZ VÜCUT HAREKETLERİ, NEFES ALMA GÜÇLÜĞÜ, HAFIZA VE ALGI SORUNLARI GİBİ VÜCUT BÜTÜNLÜĞÜMÜ ETKİLEYEN BELİRTİLER VAR. FİZİKSEL VE ZİHİNSEL SORUNLARIMIN HASTALIK OLARAK YORUMLANMAYIP, BU YENİ BİLGİLER DOĞRULTUSUNDA YARALANMA VE İŞKENCE İDDİALARI YÖNÜNDEN İNCELENMESİNİ İSTİYORUM. TELEFON VE BİLGİSAYARLARIN KAMERA, MİKROFON, KONUM VE SENSÖRLERİNE İZİNSİZ ERİŞİM, CİHAZLARIN UZAKTAN KONTROLÜ, ÖZEL KONUŞMA VE GÖRÜNTÜLERİN KAYDEDİLMESİ, KİŞİSEL VERİLERİN HUKUKA AYKIRI ELDE EDİLİP PAYLAŞILMASI İDDİALARI DA ARAŞTIRILMALIDIR. ARAÇLARIN ELEKTRONİK SİSTEMLERİNE MÜDAHALE EDİLEREK GÜVENLİĞİN TEHLİKEYE SOKULMASI VE CİHAZLARIN KASITLI ARIZALI GÖSTERİLMESİ İHTİMALİ İNCELENMELİDİR. YAYINLARIMIN VE DAYANAKLARININ İNCELENMESİNİ, DİJİTAL DELİLLERİN KORUNMASINI, BAĞIMSIZ ADLİ BİLİŞİM, ELEKTRONİK, BİYOMEDİKAL VE ADLİ TIP İNCELEMELERİ YAPILMASINI, YETKİSİZ ERİŞİMLERİN VE OLASI BEDENSEL MÜDAHALELERİN ARAŞTIRILMASINI, SORUMLULARIN TESPİTİNİ VE KAPSAMLI SORUŞTURMA BAŞLATILMASINI TALEP EDİYORUM. EK BİLGİLER: https://www.instagram.com/mantiksal.maneviyat",
+        "fileUrl": "https://gwlprodc.ng112.gov.tr/Consumer/Services/General/WebIhbar/api/File/Media/12-12-2026/12-12-2026_12:58:02_33395285592",
+        "instutionId": 1,
+        "addressDescription": "ÖMER LÜTFÜ SARAL APT."
+      },
+      "personelInformation": {
+        "address": "SULAKLI MAH. SULTAN MURAT SOK. ÖMER LÜTFÜ SARAL APT. NO 2 OF/TRABZON",
+        "email": "ebsaral@icloud.com",
+        "identityNumber": "33395285592",
+        "ipAddress": "88.238.9.196",
+        "isForeign": false,
+        "lastName": "SARAL",
+        "name": "EMİN BUĞRA",
+        "phoneNumber": "(532) 258 00 93",
+        "passportNumber": null
+      },
+      "coastGuardInformation": {
+        "acm": {
+          "id": 61,
+          "name": "Trabzon",
+          "longitude": 39.724114,
+          "latitude": 41.003558
+        },
+        "matchedCity": {
+          "id": 61,
+          "name": "Trabzon",
+          "longitude": 39.724114,
+          "latitude": 41.003558
+        },
+        "matchedDistrict": null
+      }
+    },
+    "method": "POST"
+  },
+  "response": {
+    "data": {
+      "caseId": "178852714",
+      "message": "Vakanız başarıyla oluşturuldu",
+      "timestamp": "2026-12-12T09:58:03.575Z",
+      "city": "TRABZON",
+      "district": "OF"
+    },
+    "success": true,
+    "messageTranslateKey": "FORM_SENDED",
+    "timestamp": 1797069483575,
+    "_timestamp_tr": "12 Aralık 2026, 13:58:03.575 (UTC+3, Türkiye saati)",
+    "_timestamp_utc": "12 Dec 2026, 10:58:03.575",
+    "nonce": "c0f393f2c8dfed6a5acc335c14b4284c"
+  }
+}
