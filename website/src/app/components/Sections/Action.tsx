@@ -76,6 +76,17 @@ const Action = () => {
           </article>
         </div>
       )}
+
+      {content.emergencyComplaint && (
+        <div className='flex flex-row items-start justify-center gap-2 sm:gap-4 text-rose-700 w-full md:px-4'>
+          <div className='mt-7 flex items-start shrink-0'>
+            <FaFileAlt size={24} />
+          </div>
+          <article className='prose-custom-all text-left w-full'>
+            <MarkdownRenderer>{content.emergencyComplaint.value}</MarkdownRenderer>
+          </article>
+        </div>
+      )}
     </>
   );
 

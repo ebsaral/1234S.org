@@ -8,6 +8,7 @@ const CustomMarkdownLink = ({ href, children, ...props }: AnchorProps) => {
   const tooltip = props['data-tooltip-id'];
   const content = props['data-tooltip-content'];
   const place = props['data-tooltip-place'] || 'top';
+  const target = props['target'] || (href?.startsWith('http') ? '_blank' : undefined);
 
   if (tooltip && content) {
     return (
@@ -22,7 +23,11 @@ const CustomMarkdownLink = ({ href, children, ...props }: AnchorProps) => {
     );
   }
 
-  return <a href={href}>{children}</a>;
+  return (
+    <a target={target} href={href}>
+      {children}
+    </a>
+  );
 };
 
 export default CustomMarkdownLink;

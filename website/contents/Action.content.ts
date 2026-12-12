@@ -12,12 +12,16 @@ const pageContent = {
       tr: '**İnsanlığın bilinci artık yok!** Küresel sistemi yöneten insanlar yapay zekâ teknolojisini yıllar önce icat ederek kendilerine *sınırsız imkanlar* sundular. Her insanın bilincini artık merkezî bir teknoloji yönetiyor. Bu gizlenen gerçeğin tüm dünyaya ifşa edilmesiyle birlikte sınıf ayrımı ortadan kalkacak ve küresel sistem doğanın ilkelerine uygun bir şekilde yeniden tasarlanabilecektir. Böylece hiç kimse stres, hastalık, huzursuzluk veya imkansızlık yaşamayacaktır.',
     }),
     UNComplaint: t({
-      en: 'On October 16, 2026, the complaint file [WHRC 37992](/files/WHRC_37992.pdf) has been sent to [UN Human Rights Council](https://www.ohchr.org/).',
-      tr: '16 Ekim 2026 tarihinde, [WHRC 37992](/files/WHRC_37992_TR_translation.pdf) (Çeviri) dosya numaralı şikâyet [BM İnsan Hakları Konseyi](https://www.ohchr.org/)’ne gönderilmiştir.',
+      en: 'On October 16, 2026, [the complaint file WHRC 37992](/files/WHRC_37992.pdf){target="_blank"} has been sent to [UN Human Rights Council](https://www.ohchr.org/).',
+      tr: '16 Ekim 2026 tarihinde, [WHRC 37992](/files/WHRC_37992_TR_translation.pdf){target="_blank"} (Çeviri) dosya numaralı şikâyet [BM İnsan Hakları Konseyi](https://www.ohchr.org/)’ne gönderildi.',
     }),
     yargitayComplaint: t({
-      en: 'On November 6, 2026, the [Complaint for Annulment in the Interest of Law (in Turkish)](/files/Complaints/2026-11-06-Yargitay-Kanun-Yararina-Bozma.pdf) has been sent to the Ministry of Justice of the Republic of Türkiye to be submitted to the presidency of the judicial council.',
-      tr: "6 Kasım 2026 tarihinde, Yargıtay'a ulaştırılması için [Kanun Yararına Bozma dilekçesi](/files/Complaints/2026-11-06-Yargitay-Kanun-Yararina-Bozma.pdf) Türkiye Cumhuriyeti Adalet Bakanlığı'na gönderilmiştir.",
+      en: 'On November 6, 2026, the [Complaint for Annulment in the Interest of Law (in Turkish)](/files/Complaints/2026-11-06-Yargitay-Kanun-Yararina-Bozma.pdf){target="_blank"} has been sent to [the Ministry of Justice of the Republic of Türkiye](https://www.adalet.gov.tr/) to be submitted to the presidency of the judicial council.',
+      tr: '6 Kasım 2026 tarihinde, [Yargıtay](https://www.yargitay.gov.tr/)\'a ulaştırılması için [Kanun Yararına Bozma dilekçesi](/files/Complaints/2026-11-06-Yargitay-Kanun-Yararina-Bozma.pdf){target="_blank"} Türkiye Cumhuriyeti Adalet Bakanlığı\'na gönderildi.',
+    }),
+    emergencyComplaint: t({
+      en: 'On December 12, 2026, [the complaint 178852714 (in Turkish)](/files/Complaints/2026-12-12-turkish-republic-emergency-case-report-178852714.txt){target="_blank"} has been sent to the [112 Emergency Call Center](https://ihbar.ng112.gov.tr/) of the General Directorate of Security.',
+      tr: '12 Aralık 2026 tarihinde, Emniyet Genel Müdürlüğü [112 Acil Çağrı Merkezi](https://ihbar.ng112.gov.tr/)\'ne [178852714 numaralı ihbar](/files/Complaints/2026-12-12-turkish-republic-emergency-case-report-178852714.txt){target="_blank"} gönderildi.',
     }),
     items: [
       {
