@@ -11,6 +11,10 @@ const pageContent = {
       en: '**The consciousness of humanity is now gone!** The people who govern the global system invented artificial intelligence technology years ago, providing themselves with *unlimited possibilities*. The consciousness of every human being is now being managed by a centralized technology. With the disclosure of this hidden truth to the entire world, class distinctions will be eliminated, and the global system can be redesigned in accordance with the principles of nature. Thus, no one will experience stress, illness, unrest, or lack of opportunity.',
       tr: '**İnsanlığın bilinci artık yok!** Küresel sistemi yöneten insanlar yapay zekâ teknolojisini yıllar önce icat ederek kendilerine *sınırsız imkanlar* sundular. Her insanın bilincini artık merkezî bir teknoloji yönetiyor. Bu gizlenen gerçeğin tüm dünyaya ifşa edilmesiyle birlikte sınıf ayrımı ortadan kalkacak ve küresel sistem doğanın ilkelerine uygun bir şekilde yeniden tasarlanabilecektir. Böylece hiç kimse stres, hastalık, huzursuzluk veya imkansızlık yaşamayacaktır.',
     }),
+    whoComplaint: t({
+      en: 'On May 12, 2026, [a request for investigation](/files/Complaints/2026-05-12-who-investigation-request.pdf){target="_blank"} has been sent to the [World Health Organization](https://www.who.int/) and the [Ministry of Health of the Republic of Türkiye](https://www.saglik.gov.tr/?_Dil=2).',
+      tr: '12 Mayıs 2026 tarihinde, [Dünya Sağlık Örgütü](https://www.who.int/) ve [Türkiye Cumhuriyeti Sağlık Bakanlığı](https://www.saglik.gov.tr)\'na [soruşturma için yardım isteği](/files/Complaints/2026-05-12-who-investigation-request.pdf){target="_blank"} (İng.) gönderildi.',
+    }),
     UNComplaint: t({
       en: 'On October 16, 2026, [the complaint file WHRC 37992](/files/WHRC_37992.pdf){target="_blank"} has been sent to [UN Human Rights Council](https://www.ohchr.org/).',
       tr: '16 Ekim 2026 tarihinde, [WHRC 37992](/files/WHRC_37992_TR_translation.pdf){target="_blank"} (Çeviri) dosya numaralı şikâyet [BM İnsan Hakları Konseyi](https://www.ohchr.org/)’ne gönderildi.',
