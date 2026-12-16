@@ -118,7 +118,7 @@ const Footer = () => {
               </div>
               <div className='flex flex-col items-center justify-center gap-3 sm:gap-5 link-underline'>
                 <Image
-                  src={content.badge.release.img}
+                  src={content.badge.release.img.value}
                   alt={content.badge.release.alt.value}
                   width={80}
                   height={20}
