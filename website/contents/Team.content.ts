@@ -32,7 +32,7 @@ const pageContent = {
       example: {
         href: t({
           en: '/files/Applications/MIT-Solve-2027-Global_Economic_Prosperity_Challenge.pdf',
-          tr: '/files/Applications/BiGG4Future-76351-nolu-1512-Teknogirisim-Sermayesi-Destegi-Programi-(BiGG).pdf',
+          tr: '/files/Applications/BiGGNITE-76351-nolu-1512-Teknogirisim-Sermayesi Destegi-Programi-(BiGG).pdf',
         }),
         text: t({
           en: 'Read our solution sent to MIT Solve Challenge.',
@@ -41,11 +41,11 @@ const pageContent = {
         source: {
           label: t({
             en: 'MIT Solve 2027 Challenge',
-            tr: 'BiGG4FUTURE Konsorsiyumu',
+            tr: 'BiGGNITE Instagram sayfası',
           }),
           href: t({
             en: 'https://solve.mit.edu/challenges/2027-global-economic-prosperity-challenge',
-            tr: 'https://bigg4future.com/',
+            tr: 'https://www.instagram.com/biggnite/',
           }),
         },
       },
