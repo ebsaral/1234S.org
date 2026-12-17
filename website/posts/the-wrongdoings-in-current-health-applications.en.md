@@ -7,7 +7,7 @@ created: 2026-03-16
 updated: 2026-10-31
 authorName: Emin Buğra Saral
 authorUrl: https://0.1234S.org 
-order: 3
+order: 2
 published: true
 ---
 The teachings of [Logical Spirituality](/spirituality) explain that every disease is a consequence of behavior. In the shared journey of life that we experience with other living beings, we must improve the actions that cause us to lose our health *(luck)*. Therefore, correcting society's harmful practices by learning from each disease is necessary for the health of all of us.
