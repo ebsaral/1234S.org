@@ -55,48 +55,19 @@ const Action = () => {
 
   const renderComplaints = () => (
     <>
-      {content.whoComplaint && (
-        <div className='flex flex-row items-start justify-center gap-2 sm:gap-4 text-rose-700 w-full md:px-4'>
-          <div className='mt-7 flex items-start justify-start shrink-0'>
-            <FaFileAlt size={24} />
-          </div>
-          <article className='prose-custom-all text-left w-full'>
-            <MarkdownRenderer>{content.whoComplaint.value}</MarkdownRenderer>
-          </article>
-        </div>
-      )}
-
-      {content.UNComplaint && (
-        <div className='flex flex-row items-start justify-center gap-2 sm:gap-4 text-rose-700 w-full md:px-4'>
-          <div className='mt-7 flex items-start justify-start shrink-0'>
-            <FaFileAlt size={24} />
-          </div>
-          <article className='prose-custom-all text-left w-full'>
-            <MarkdownRenderer>{content.UNComplaint.value}</MarkdownRenderer>
-          </article>
-        </div>
-      )}
-
-      {content.yargitayComplaint && (
-        <div className='flex flex-row items-start justify-center gap-2 sm:gap-4 text-rose-700 w-full md:px-4'>
-          <div className='mt-7 flex items-start shrink-0'>
-            <FaFileAlt size={24} />
-          </div>
-          <article className='prose-custom-all text-left w-full'>
-            <MarkdownRenderer>{content.yargitayComplaint.value}</MarkdownRenderer>
-          </article>
-        </div>
-      )}
-
-      {content.emergencyComplaint && (
-        <div className='flex flex-row items-start justify-center gap-2 sm:gap-4 text-rose-700 w-full md:px-4'>
-          <div className='mt-7 flex items-start shrink-0'>
-            <FaFileAlt size={24} />
-          </div>
-          <article className='prose-custom-all text-left w-full'>
-            <MarkdownRenderer>{content.emergencyComplaint.value}</MarkdownRenderer>
-          </article>
-        </div>
+      {content.complaints && content.complaints.length > 0 && (
+        <>
+          {content.complaints.map((complaint, index) => (
+            <div className='flex flex-row items-start justify-center gap-2 sm:gap-4 text-rose-700 w-full md:px-4'>
+              <div className='mt-7 flex items-start justify-start shrink-0'>
+                <FaFileAlt size={24} />
+              </div>
+              <article className='prose-custom-all text-left w-full'>
+                <MarkdownRenderer>{complaint.value}</MarkdownRenderer>
+              </article>
+            </div>
+          ))}
+        </>
       )}
     </>
   );
@@ -125,14 +96,14 @@ const Action = () => {
       </div>
       <div className='max-w-5xl mx-auto relative flex flex-col items-center justify-start'>
         {/* Mobile position */}
-        {(content.UNComplaint || content.yargitayComplaint) && (
+        {content.complaints && content.complaints.length > 0 && (
           <div className='block md:hidden mb-8'>
             <div className='flex flex-col gap-2 w-full'>{renderComplaints()}</div>
           </div>
         )}
 
         {/* Desktop position*/}
-        {(content.UNComplaint || content.yargitayComplaint) && (
+        {content.complaints && content.complaints.length > 0 && (
           <div className='hidden md:grid md:col-span-2 grid-cols-2 gap-4 w-full mt-4 mb-10'>{renderComplaints()}</div>
         )}
       </div>
