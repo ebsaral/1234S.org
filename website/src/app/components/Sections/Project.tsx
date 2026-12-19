@@ -4,7 +4,6 @@ import { useIntlayer } from 'react-intlayer';
 
 import { LuGift, LuGlobe, LuHeart, LuImagePlay, LuLightbulb, LuTreeDeciduous } from 'react-icons/lu';
 
-import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { MarkdownRenderer } from 'react-intlayer/markdown';
 import { Card, CardContent } from '../ui/card';
@@ -126,14 +125,6 @@ const Project = () => {
             })}
           </div>
         )}
-      </div>
-      <div className='text-center'>
-        <Link
-          href={content.reading.href.value}
-          className='relative z-10 inline-flex items-center justify-center rounded-full bg-white px-7 py-3 my-5 text-lg font-semibold text-blue-950 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:bg-purple-100 hover:shadow-xl focus-visible:outline-hidden focus-visible:ring-4 focus-visible:ring-white/50 active:translate-y-0 active:scale-95'
-        >
-          <div className='max-w-4xl mx-auto text-center'>{content.reading.text.value}</div>
-        </Link>
       </div>
     </section>
   );

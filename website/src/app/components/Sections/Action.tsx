@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import React, { useEffect, useRef, useState } from 'react';
 import { FaFileAlt } from 'react-icons/fa';
 import { FaBuildingShield } from 'react-icons/fa6';
@@ -94,17 +95,25 @@ const Action = () => {
           </div>
         </div>
       </div>
+      <div className='text-center'>
+        <Link
+          href={content.reading.href.value}
+          className='relative z-10 inline-flex items-center justify-center rounded-full bg-white px-7 py-3 my-2 mb-5 text-lg font-semibold text-blue-950 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:bg-purple-100 hover:shadow-xl focus-visible:outline-hidden focus-visible:ring-4 focus-visible:ring-white/50 active:translate-y-0 active:scale-95'
+        >
+          <div className='max-w-4xl mx-auto text-center'>{content.reading.text.value}</div>
+        </Link>
+      </div>
       <div className='max-w-5xl mx-auto relative flex flex-col items-center justify-start'>
         {/* Mobile position */}
         {content.complaints && content.complaints.length > 0 && (
-          <div className='block md:hidden mb-8'>
+          <div className='block md:hidden'>
             <div className='flex flex-col gap-2 w-full'>{renderComplaints()}</div>
           </div>
         )}
 
         {/* Desktop position*/}
         {content.complaints && content.complaints.length > 0 && (
-          <div className='hidden md:grid md:col-span-2 grid-cols-2 gap-4 w-full mt-4 mb-10'>{renderComplaints()}</div>
+          <div className='hidden md:grid md:col-span-2 grid-cols-2 gap-4 w-full mt-4 mb-2'>{renderComplaints()}</div>
         )}
       </div>
       <div className='max-w-5xl mx-auto relative mb-10 flex flex-col items-center justify-start'>

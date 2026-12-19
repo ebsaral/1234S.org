@@ -65,16 +65,6 @@ const pageContent = {
       en: 'Better health. More luck. Countless opportunities.',
       tr: 'Daha iyi sağlık. Daha fazla şans. Sayısız fırsat.',
     }),
-    reading: {
-      href: t({
-        en: '/en/blog/the-root-of-new-politics',
-        tr: '/tr/blog/yeni-siyasetin-kokeni',
-      }),
-      text: t({
-        en: 'Read Our Article',
-        tr: 'Makalemizi Okuyun',
-      }),
-    },
   },
 } satisfies Dictionary;
 
