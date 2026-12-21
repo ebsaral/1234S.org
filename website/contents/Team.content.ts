@@ -35,7 +35,7 @@ const pageContent = {
           tr: '/files/Applications/BiGGNITE-76351-nolu-1512-Teknogirisim-Sermayesi Destegi-Programi-(BiGG).pdf',
         }),
         text: t({
-          en: 'Read our solution sent to MIT Solve Challenge.',
+          en: 'Read our solution sent to MIT Solve Challenge. (Rejected)',
           tr: "TÜBİTAK BiGG 2027-1 Programı'na gönderdiğimiz başvuruyu okuyun.",
         }),
         source: {
