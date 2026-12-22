@@ -59,7 +59,10 @@ const Action = () => {
       {content.complaints && content.complaints.length > 0 && (
         <>
           {content.complaints.map((complaint, index) => (
-            <div className='flex flex-row items-start justify-center gap-2 sm:gap-4 text-rose-700 w-full md:px-4'>
+            <div
+              key={index}
+              className='flex flex-row items-start justify-center gap-2 sm:gap-4 text-rose-700 w-full md:px-4'
+            >
               <div className='mt-7 flex items-start justify-start shrink-0'>
                 <FaFileAlt size={24} />
               </div>
