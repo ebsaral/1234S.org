@@ -1,5 +1,5 @@
 import { MarkdownProvider } from 'react-intlayer/markdown';
-import Markdown from 'react-markdown';
+import Markdown, { defaultUrlTransform } from 'react-markdown';
 import rehypeRaw from 'rehype-raw';
 import rehypeUnwrapImages from 'rehype-unwrap-images';
 import remarkAttrs from 'remark-attrs';
@@ -23,6 +23,7 @@ const MP = ({ children }: React.PropsWithChildren) => {
             remarkPlugins={[remarkGfm, remarkAttrs]}
             rehypePlugins={[rehypeRaw, rehypeUnwrapImages]}
             components={components}
+            urlTransform={(url) => (/^tel:/i.test(url) ? url : defaultUrlTransform(url))}
           >
             {content}
           </Markdown>
