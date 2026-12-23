@@ -4,7 +4,7 @@ title: Güncel Sağlık Uygulamalarındaki Yanlışlar
 subtitle: Yasa dışı küresel ekonomi sistemindeki sahte bilimsel yönlendirmelerden kaynaklanan yanlışları fark etmeliyiz. Böylece tüm hastalıkları ortadan kaldırabilecek adımları atabilir, hataları ve hilekârlıkları düzeltebiliriz.
 image: /images/blog/sahadet-finger.jpg
 created: 2026-03-16
-updated: 2026-12-17
+updated: 2026-12-23
 authorName: Emin Buğra Saral
 authorUrl: https://0.1234S.org
 order: 2
@@ -29,7 +29,7 @@ Herhangi bir sağlık sorununa yönelik halk arasında önerilen tedavi yönteml
 
 Yaşam döngülerimizde yalnızca kendimize veya kendi çevremize yatırım yapmamız, doğadaki adaletin sağlanabilmesi için genel sağlığımızı kaybetmemize yol açar. Böylece sorumluluk almadığımız durumlardan kaynaklanan sonuçlarla yüzleşmek zorunda kalırız. Herhangi bir ülkedeki yönetim sorunlarına çözüm bulma konusunda sorumluluk alınmaması, tüm toplumun refahını kaybetmesine yol açar. Bu durum, herhangi bir ailenin içindeki yaşama da benzer şekilde yansır.
 
-**Vücudumuzdaki cihaz hiç hastalanmamızı sağlayabilme özelliğine sahip.**
+**Vücudumuzdaki cihaz hiç hastalanmamamızı sağlayabilme özelliğine sahip.**
 
 Şirketlerin gelir elde etmek amacıyla uyguladıkları hilekârlıklar ve adaletsizlikler, vatandaşların tekrar tekrar sağlıklarını kaybetmelerine yol açıyor. Toplumdaki umursamaz tüketim alışkanlıkları ve yönetimdeki adaletsizlikler nedeniyle, bilinçsiz bir hayvan misali vücudumuzdaki biyolojik cihazlarla yaşıyoruz. Bu durumun değişmesi ve tüm toplumun sağlığına yeniden kavuşması için her vatandaşın sorumluluk alması gerekiyor.
 
