@@ -18,7 +18,7 @@ published: true
 
 **The following examples illustrate how centralized artificial intelligence technology, installed into our bodies without our consent, linked to the global economic system, and backed by major technology companies, deceives us.** This technology within our bodies controls and directs all our emotions and actions in the interests of an illegal global political agenda.
 
-> For more information about this technology, read the article [The Rape Case of Big Tech Companies!](/en/blog/the-rape-case-of-big-tech-companies).
+> For more information about this technology, read the article [The Criminal Case of Big Tech Companies!](/en/blog/the-criminal-case-of-big-tech-companies).
 
 **The technology within our bodies is under the control of those who manage public health and global climate conditions in an illegal negative setup!** The wealthiest people in the world live with consciousnesses and bodies that are connected to this technology too. This centralized artificial intelligence technology, of which the public is unaware yet, offers the following capabilities:
 

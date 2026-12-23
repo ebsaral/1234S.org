@@ -1,15 +1,19 @@
 ---
-name: the-rape-case-of-big-tech-companies
-title: The Rape Case of Big Tech Companies!
+name: the-criminal-case-of-big-tech-companies
+title: The Criminal Case of Big Tech Companies!
 subtitle: "A major scandal that concerns every citizen: The damage to public health and the environment caused by the illicit global economic model linked to a centralized artificial intelligence system."
 image: /images/blog/apple-imac.jpg
 created: 2025-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 authorName: Emin Buğra Saral
 authorUrl: https://0.1234S.org
 order: 1
 published: true
 ---
+**⚠️ Warning: In this article, you are going to learn that cases currently interpreted as illness and accident in the current system are, in fact, cases of torture and injury caused by big tech companies.**
+
+---
+
 **Technology companies have been managing an illegal global economic system (and thereby our lives) for years by using a centralized artificial intelligence system.** Together with biological devices implanted into our bodies without our consent, this system keeps our lives under control and distorts our shared universal reality through extraordinary methods [that mislead us](){data-tooltip-id="tooltip" data-tooltip-content="Paralogism: An unintentional error in reasoning made while processing information through rational thought; a departure from logical consistency."}. The fact that devices we use in our daily lives, such as smartphones and cars, operate in conjunction with the devices inside our bodies clearly reveals the scale of this globally orchestrated fraud.
 
 

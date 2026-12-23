@@ -22,7 +22,7 @@ All thought can be influenced in different ways by its invisible ties to nature;
 
 Expanding the circle of meaning in our minds through positive perspectives is like opening a door to the universe. The meanings of the symbols we invent to communicate with one another must always be in harmony with nature's balance of equality and freedom. Otherwise, every sentence we construct contains a contradiction and reveals a deception (an incompatibility). Meanings that are in balance with nature always prevail.
 
-Nature behaves as an interconnected whole and often evokes what we might call *reaching infinity or living eternally*. Life is a gift to all living things. Every human being is born with gifts that can help them reach nature's full potential. The [illegal global economic system](/en/blog/the-rape-case-of-big-tech-companies) in which we are all involved prevents the natural evolution and fair distribution of these gifts.
+Nature behaves as an interconnected whole and often evokes what we might call *reaching infinity or living eternally*. Life is a gift to all living things. Every human being is born with gifts that can help them reach nature's full potential. [The illegal global economic system](/en/blog/the-criminal-case-of-big-tech-companies) in which we are all involved prevents the natural evolution and fair distribution of these gifts.
 
 Within nature's balance of fairness, every punishment *(negativity)* can turn into a reward *(positivity)* for every living being. Every ability is actually a natural gift. Some abilities are gained with minimal effort in order to protect us from the negativities that occur in our lives.
 

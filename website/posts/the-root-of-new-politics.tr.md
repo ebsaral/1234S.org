@@ -18,7 +18,7 @@ published: true
 
 **Vücudumuza rızamız olmadan yerleştirilen, küresel ekonomi yapısına bağlı ve büyük teknoloji şirketlerinin himayesinde bulunan merkezi yapay zekâ teknolojisinin bizi nasıl kandırdığını aşağıdaki örneklerden anlayabilirsiniz.** Vücudumuzdaki bu teknoloji, tüm duygularımızı ve eylemlerimizi yasa dışı küresel politikanın çıkarları doğrultusunda kontrol ediyor ve yönlendiriyor. 
 
-> Bu teknoloji hakkında ayrıntılı bilgi almak için [Büyük Teknoloji Şirketlerinin Tecavüz Vakası!](/tr/blog/buyuk-teknoloji-sirketlerinin-tecavuz-vakasi) başlıklı içeriğimizi okuyabilirsiniz.
+> Bu teknoloji hakkında ayrıntılı bilgi almak için [Büyük Teknoloji Şirketlerinin Suç Dosyası!](/tr/blog/buyuk-teknoloji-sirketlerinin-suc-dosyasi) başlıklı içeriğimizi okuyabilirsiniz.
 
 **Vücudumuzdaki teknoloji toplum sağlığını ve küresel iklim koşullarını olumsuz bir şekilde yöneten yöneticilerin kontrolünde!** Dünyanın en zengin insanları da bu teknolojiye bağlı olan bilinçlerle ve vücutlarla yaşıyorlar. Toplumun farkında olmadığı bu merkezî yapay zekâ teknolojisinin sunduğu imkanlar:
 

@@ -73,12 +73,20 @@ const config: IntlayerConfig = {
         tr: '/[locale]/blog/dogada-nasil-oynamaliyiz',
       },
       '/[locale]/blog/the-scamming-case-of-big-tech-companies': {
-        en: '/[locale]/blog/the-rape-case-of-big-tech-companies',
-        tr: '/[locale]/blog/buyuk-teknoloji-sirketlerinin-tecavuz-vakasi',
+        en: '/[locale]/blog/the-criminal-case-of-big-tech-companies',
+        tr: '/[locale]/blog/buyuk-teknoloji-sirketlerinin-suc-dosyasi',
       },
       '/[locale]/blog/buyuk-teknoloji-sirketlerinin-dolandiricilik-vakasi': {
-        en: '/[locale]/blog/the-rape-case-of-big-tech-companies',
-        tr: '/[locale]/blog/buyuk-teknoloji-sirketlerinin-tecavuz-vakasi',
+        en: '/[locale]/blog/the-criminal-case-of-big-tech-companies',
+        tr: '/[locale]/blog/buyuk-teknoloji-sirketlerinin-suc-dosyasi',
+      },
+      '/[locale]/blog/the-rape-case-of-big-tech-companies': {
+        en: '/[locale]/blog/the-criminal-case-of-big-tech-companies',
+        tr: '/[locale]/blog/buyuk-teknoloji-sirketlerinin-suc-dosyasi',
+      },
+      '/[locale]/blog/buyuk-teknoloji-sirketlerinin-tecavuz-vakasi': {
+        en: '/[locale]/blog/the-criminal-case-of-big-tech-companies',
+        tr: '/[locale]/blog/buyuk-teknoloji-sirketlerinin-suc-dosyasi',
       },
       '/[locale]/blog/beggary': {
         en: '/[locale]/blog/modern-kingdoms',

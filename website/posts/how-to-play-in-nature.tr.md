@@ -24,7 +24,7 @@ Zihnimizdeki anlam kümesini olumlu bakış açılarıyla genişletmemiz, evreni
 
 Doğa, bir bütün olarak hareket eder ve çoğu zaman *sonsuzluğa ulaşmayı veya sonsuzluğu yaşamayı* hatırlatır. Yaşam, tüm canlılara bir armağandır. Her insan doğuştan, doğanın tam potansiyeline ulaşmaya layık hediyeleri benliğinde taşır. Birçok kültürel ve sistematik engel, her bireyin sonsuzluğa uzanan şansını —hatta doğmadan önce— bozabilir.
 
-Doğanın adalet dengesi içinde her ceza *(olumsuzluk)*, her canlı için bir ödüle *(olumluluğa)* dönüşebilir. Her yetenek aslında doğal bir hediyedir. İçerisinde bulunduğumuz [yasa dışı küresel ekonomi sistemi](/tr/blog/buyuk-teknoloji-sirketlerinin-tecavuz-vakasi) ise hediyelerin doğal bir şekilde evrilmesine ve adil dağılmasına engel olur.
+Doğanın adalet dengesi içinde her ceza *(olumsuzluk)*, her canlı için bir ödüle *(olumluluğa)* dönüşebilir. Her yetenek aslında doğal bir hediyedir. İçerisinde bulunduğumuz [yasa dışı küresel ekonomi sistemi](/tr/blog/buyuk-teknoloji-sirketlerinin-suc-dosyasi) ise hediyelerin doğal bir şekilde evrilmesine ve adil dağılmasına engel olur.
 
 Düşüncelerimiz bakış açılarımızın önyargılarına hapsolduğunda, doğanın eşitlik ve özgürlük denklemine odaklanmalıyız. Böylece karşılaştığımız her zorlukta anlam çemberimizi biraz daha genişletebiliriz. Her yinelemede empati kurmayı, şefkat göstermeyi ve olumlu kalmayı başarabilirsek, doğa hem varlığımızı hem de çevremizi ödüllendirmeye devam eder.
 

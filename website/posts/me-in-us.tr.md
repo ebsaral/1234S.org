@@ -61,7 +61,7 @@ Annem, babam, kardeşim ve arkadaşlarım gibi milyonlarca insan var. Kardeşimi
 - "Dışarı çıkabilir miyim?", "tuvalete gidebilir miyim?", "yemek yiyebilir miyim?" diye yapmak istediği her şeyi bana sorduğunda sinirlendim ve neden her şeyi bize sorduğunu anlamadım. Seçimlerinin ve eylemlerinin yapay bir şekilde manipüle edildiğini fark etmedim.
 - "Ateş ediyorlar bana!" dediğinde, "kimse sana ateş etmiyor" diyecek kadar cahildim. Vücudundaki yapay tepkimeleri (tetiklenmeleri) telaffuz ettiğini anlamadım...
 
-> Bahsi geçen yapay tepkimelerin nasıl oluştuğunu anlamak için [Büyük Teknoloji Şirketlerinin Tecavüz Vakası!](/tr/blog/buyuk-teknoloji-sirketlerinin-tecavuz-vakasi) isimli yazıyı okuyabilirsiniz.
+> Bahsi geçen yapay tepkimelerin nasıl oluştuğunu anlamak için [Büyük Teknoloji Şirketlerinin Suç Dosyası!](/tr/blog/buyuk-teknoloji-sirketlerinin-suc-dosyasi) isimli yazıyı okuyabilirsiniz.
 
 Kardeşimin kurduğu cümleleri tercüme edebilecek bilgi ve tecrübeye ulaşmak için farkında olmadan yıllarca zorluk yaşadım. Kendime atfettiğim meraklı, inatçı ve becerikli olma özelliklerinden yararlanarak attığım adımların yalnızca kendi yolculuğumla ilgili olmadığını sonunda anladım.
 

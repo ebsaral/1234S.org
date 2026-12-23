@@ -41,8 +41,8 @@ const pageContent = {
           tr: 'Hukuki süreç ve kamuoyunun bilgilendirilmesi',
         }),
         subtitle: t({
-          en: '- Explaining [The Rape Case Of Big Tech Companies](/en/blog/the-rape-case-of-big-tech-companies) to the public and filing lawsuits against responsible parties to initiate legal proceedings.\n- Reporting to the public about the illegal business practices of those companies and legal proceedings transparently, honestly, and in detail.',
-          tr: "- [Büyük Teknoloji Şirketlerinin Tecavüz Vakası](/tr/blog/buyuk-teknoloji-sirketlerinin-tecavuz-vakasi)'nın kamuoyuna açıklanması ve sorumlular hakkında yasal işlemlerin başlatılması için davalar açılması.\n- Bu şirketlerin yasa dışı ticari uygulamaları ve hukuki süreç hakkında kamuoyunu şeffaf, dürüst ve ayrıntılı bir şekilde bilgilendirmek.",
+          en: '- Explaining [The Criminal Case Of Big Tech Companies](/en/blog/the-criminal-case-of-big-tech-companies) to the public and filing lawsuits against responsible parties to initiate legal proceedings.\n- Reporting to the public about the illegal business practices of those companies and legal proceedings transparently, honestly, and in detail.',
+          tr: "- [Büyük Teknoloji Şirketlerinin Suç Dosyası](/tr/blog/buyuk-teknoloji-sirketlerinin-suc-dosyasi)'nın kamuoyuna açıklanması ve sorumlular hakkında yasal işlemlerin başlatılması için davalar açılması.\n- Bu şirketlerin yasa dışı ticari uygulamaları ve hukuki süreç hakkında kamuoyunu şeffaf, dürüst ve ayrıntılı bir şekilde bilgilendirmek.",
         }),
         status: {
           key: 'on-hold',

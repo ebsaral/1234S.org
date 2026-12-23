@@ -1,16 +1,20 @@
 ---
-name: buyuk-teknoloji-sirketlerinin-tecavuz-vakasi
-title: Büyük Teknoloji Şirketlerinin Tecavüz Vakası!
+name: buyuk-teknoloji-sirketlerinin-suc-dosyasi
+title: Büyük Teknoloji Şirketlerinin Suç Dosyası!
 subtitle: "Tüm vatandaşları ilgilendiren büyük bir skandal: Merkezî yapay zekâ sistemine bağlı olan yasa dışı küresel ekonomi modelinin toplum ve çevre sağlığına verdiği zararlar."
 image: /images/blog/apple-imac.jpg
 created: 2025-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 authorName: Emin Buğra Saral
 authorUrl: https://0.1234S.org
 order: 1
 published: true
 ---
-**Teknoloji şirketleri, merkezî bir yapay zekâ sistemi kullanarak yıllardır yasa dışı bir küresel ekonomi yapısını (hayatımızı) yönetiyorlar.** Rızamız olmadan vücutlarımıza yerleştirilen biyolojik cihazlarla birlikte hayatlarımız kontrol altında tutuluyor ve evrensel gerçeğimiz sıra dışı yöntemlerle [yanıltılıyor](){data-tooltip-id="tooltip" data-tooltip-content="Paralojizm: Akıl süzgecinden geçirirken bilmeyerek düşülen yanılgı; mantığa uymazlık."}. Günlük hayatımızda kullandığımız telefon ve araba gibi cihazların vücutlarımızdaki cihazlarla birlikte çalışması, küresel çapta uygulanan bu sahtekârlığın boyutunu açıkça gözler önüne seriyor.
+**⚠️ Uyarı: Bu makalede, mevcut sistemde hastalık ve kaza olarak yorumlanan vakaların aslında büyük teknoloji şirketlerinin neden oldukları işkence ve yaralanma vakaları olduklarını öğreneceksiniz.**
+
+---
+
+**Teknoloji şirketleri, merkezî bir yapay zekâ sistemi kullanarak yıllardır yasa dışı bir küresel ekonomi yapısını (hayatımızı) yönetiyorlar.** Rızamız olmadan vücutlarımıza yerleştirilen biyolojik cihazlarla birlikte hayatlarımız kontrol altında tutuluyor ve evrensel gerçeğimiz sıra dışı yöntemlerle [yanıltılıyor](){data-tooltip-id="tooltip" data-tooltip-content="Paralojizm: Akıl süzgecinden geçirirken bilmeyerek düşülen yanılgı; mantığa uymazlık."}. Günlük hayatımızda kullandığımız telefon ve araba gibi cihazların vücutlarımızdaki cihazlarla birlikte çalışması, küresel çapta uygulanan bu sahtekârlığın boyutunu açıkça gözler önüne seriyor. 
 
 ![Büyük Teknoloji Şirketlerinin Tecavüz Vakası!](/images/blog/apple-imac.jpg "Eski nesil bir Apple iMac.")
 

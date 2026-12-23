@@ -61,7 +61,7 @@ There are millions of people like my mother, father, brother, and friends. Withi
 - When he asked questions like "can I go out?", "can I go to toilet?", and "can I eat food?" before every action he wanted to take, I got angry and didn't understand why he was asking before everything he wanted to do. I didn't understand that his decisions were being artificially altered.
 - When he said "they are firing at me!", I was ignorant enough to say "nobody is firing at you." I didn't understand he meant the artificial triggers in his body...
 
-> To understand artificial manipulations mentioned in this article better, you can read the blog article [The Rape Case of Big Tech Companies!](/en/blog/the-rape-case-of-big-tech-companies)
+> To understand artificial manipulations mentioned in this article better, you can read the blog article [The Criminal Case of Big Tech Companies!](/en/blog/the-criminal-case-of-big-tech-companies)
 
 I unwittingly struggled for years to gain the knowledge and experience needed to translate the sentences my brother had formed. In the end, I realized that the steps I took, drawing on the qualities I attribute to myself—curiosity, stubbornness, and resourcefulness—weren't only for my own path.
 
