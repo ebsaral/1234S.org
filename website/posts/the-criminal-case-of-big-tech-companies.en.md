@@ -4,7 +4,7 @@ title: The Criminal Case of Big Tech Companies!
 subtitle: "A major scandal that concerns every citizen: The damage to public health and the environment caused by the illicit global economic model linked to a centralized artificial intelligence system."
 image: /images/blog/apple-imac.jpg
 created: 2025-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 authorName: Emin Buğra Saral
 authorUrl: https://0.1234S.org
 order: 1
@@ -19,35 +19,35 @@ published: true
 
 ![The Rape Case of Big Tech Companies!](/images/blog/apple-imac.jpg "An old generation Apple iMac.")
 
-**For more than a decade, I have been severely victimized in different countries because of the unlawful actions of major corporations and the politicians who collaborate with them.** As a result, the systematic crimes I have uncovered must be brought to the public's attention. It is crucial to expose this structure, which negatively affects public health, in detail and to implement the necessary sanctions without delay. It seems nearly impossible even with today's technology to calculate the compensation owed for the material and moral damage these companies and their affiliates have inflicted on societies. The victimization still continues.
+**For more than a decade, I have been severely victimized in different countries because of the unlawful actions of major corporations and the politicians who collaborate with them.** The victimization continues. This unlawful global structure, which harms public health, must be disclosed to the public in detail, and the necessary sanctions must be implemented urgently. Compensation for the material and moral damage inflicted on societies by these companies and their affiliates will require the current system to be changed and public health to be restored.
 
 **Important questions that this article answers:**
 
-- Why do elections fail to produce the expected results despite persistent instability in the governance of countries or companies?
-- Why do some people (artists, business owners, footballers, etc.) or products (clothing, cars, software, beliefs, etc.) receive more attention than others?
 - Why do illnesses or accidents still occur despite preventive measures being taken? Why do mental and physical problems occur?
 - Why do diseases recur, change form, or present inconsistent symptoms despite different treatment methods being applied?
-- Why do people experience unnatural or unexpected phenomena related to addictions?
+- Why do addictions develop? Why do people experience unnatural or unexpected phenomena related to addictions?
 - Why do unexpected problems arise in relationships? Why are the desired outcomes not achieved despite significant effort?
 - Why do topics that should be easy to understand fail to receive sufficient attention? Why are important issues that require focus ignored or continuously postponed?
 - Why do actions that conflict with conscience occur in the environment around you? Why do unexpected emotional changes or developments incompatible with peaceful policies take place?
+- Why do some people (artists, business owners, footballers, etc.) or products (clothing, cars, software, beliefs, etc.) receive more attention than others?
 - Why does the number of customers fail to reach the expected level despite the quality of a product? Why do users encounter unexplained problems or choose not to use your product?
+- Why do elections fail to produce the expected results despite persistent instability in the governance of countries or companies?
 
 ## Global Economic Model (Centralized Artificial Intelligence System)
 
 **At first, this may seem unbelievable: every person actually lives as a biological robot, and computers control our bodies.**
 
-Companies such as Amazon, Google, IBM, Apple, Microsoft, Meta, Fiat, BMW, Tesla, and others do more than manufacture products. They operate an economic system that provides them with structural advantages. These companies control their operating systems, application marketplaces, cloud infrastructure, hardware, and developer tools without regard for their customers' permission, consent, or health. Together with their product ecosystems, they operate platforms that function like private digital economies, where software is unlawfully integrated with hardware.
+Companies such as Amazon, Google, IBM, Apple, Microsoft, Meta, Fiat, BMW, Tesla, and others do more than manufacture products. They operate an unlawful economic system that provides them with structural advantages. These companies control their operating systems, application marketplaces, cloud infrastructure, hardware, and developer tools without regard for their users' permission, consent, or health. Together with their product ecosystems, they operate platforms that function like private digital economies, with software unlawfully integrated into the hardware.
 
 ### Biological Devices Inside Our Bodies
 
-**We live with biological devices whose implantation into our bodies and mechanisms of operation are not yet fully understood.** These devices are at the center of the global economic model involving every citizen and are connected to a centralized artificial intelligence system. Referring to these implanted devices simply as "chips" may be inaccurate. Further investigation and questioning of the manufacturers and developers are necessary to understand their structures and features.
+**We live with biological devices whose implantation into our bodies and mechanisms of operation are not yet fully understood.** These devices in our bodies are at the center of the global economic model involving every citizen and are connected to a centralized artificial intelligence system. Referring to these implanted devices simply as "chips" may be inaccurate. Further investigation is necessary, and the manufacturers and developers must be questioned, to understand their structures and features.
 
 **Having lived in countries such as Türkiye, France, the United States, and Germany, I have demonstrated the presence of biological devices inside our bodies by comparing my experiences with those of citizens from different nations.** It is not yet known whether these devices that almost completely control our bodies are connected to vaccines administered during the embryonic, fetal, infant, or childhood stages of life. The way these devices function demonstrates that they operate in synchronization with the products of technology companies and exchange data with them.
 
-Unexpected changes inside the mouth have raised suspicions that the material injected during root canal treatment and/or dental fillings may be related to these devices. The taste of the chemical liquid injected to numb the mouth during dental procedures can still be perceived years later. This device can cause chemical fluids to be secreted in the mouth independently of one's will. Similarly, it is capable of triggering chemical reactions within internal organs.
+Unexpected changes inside the mouth have raised suspicions that the material injected during root canal treatment and/or dental fillings may be related to these devices. The taste of the chemical liquid injected to numb the mouth during dental procedures can still be perceived years later. This device can cause chemical fluids to be secreted in the mouth independently of one's will. It can similarly trigger chemical reactions within our internal organs. It is not yet known how the foods we consume contribute to the technology in our bodies.
 
-**By analyzing thousands of situations I experienced over different periods, I have been able to identify the functions that this biological device controls in our bodies.** As the disruptions, discomfort, and inconsistencies I experienced became more frequent, I chose to focus entirely on this topic in 2023, and what I interpreted as the effects of artificial intelligence technology within our bodies became more apparent. By closely experiencing and observing my own body and my interactions with the people around me, I arrived at the following findings:
+**By analyzing thousands of situations I experienced over different periods, I have been able to identify the functions that this biological device controls in our bodies.** As the disruptions, discomfort, and inconsistencies I experienced increased, I chose to focus entirely on this topic in 2023, and the effects of artificial intelligence technology within our bodies became more apparent. As I tried to document these findings, I experienced severe mental and physical difficulty. By closely experiencing and observing my own body and my interactions with the people around me, I arrived at the following findings:
 
 - It can direct our eyes and control where we look. It can cause stinging, pain, redness, swelling, strabismus (crossed eyes), and burning sensations in the eyes. It can adjust whether our vision appears clearer or more blurred.
 - It can control our body's movements, especially around the cervical vertebrae. Without our consent, it can cause us to change direction through what feels like a pushing force applied to our body. This artificial pushing force can sometimes be felt very distinctly. It can alter the way we walk and our posture.
@@ -99,13 +99,13 @@ Unexpected changes inside the mouth have raised suspicions that the material inj
 
 ![Problems seen in my hand](/images/blog/hand-close-up.jpg "An example skin issue in my palm that appears and disappears from time to time.")
 
-**Taken together, these examples help us understand the kind of control mechanism that exists within our bodies.** We are living within a global economic model in which all of our choices are controlled, as though we were semi-biological humanoid robotic products. We should expose this situation, which is contrary to the shared ethical values of all societies, gain a better understanding of its effects, and eliminate it and its problems by taking the necessary measures.
+**Taken together, these examples help us understand the kind of control mechanism within our bodies.** As though we were semi-biological humanoid robotic products, we are living within a global economic model in which all of our choices are controlled. We must expose this situation, which contradicts the shared ethical values of all societies, understand its effects, and eliminate it and its problems through the necessary measures.
 
 ### Technological Devices and Software
 
 **The biological devices connected to the centralized artificial intelligence system appear to be in continuous communication with one another through constant data exchange.** The economic model built around this global system primarily benefits technological devices and software. Through the marketing strategies presented to the public, major technology companies seek to prevent people from recognizing the economic model they operate and instead portray it as beneficial. Because these companies have applied their deceptive methods on such a broad scale, it has become easier to recognize that reality is not as it is commonly perceived.
 
-**The illegal global economic system supports policies that preserve its own existence.** Within this system, automated by artificial intelligence, citizens are prevented from recognizing the truth, demanding change, and taking action. Personal and environmental influences are applied across societies, even on a micro scale. Information within societies is shaped, developed, modified, and marketed in accordance with the global policies of this system. Likewise, the flow of information is altered and directed to serve the objectives of these companies.
+**The illegal global economic system supports policies that preserve its own existence.** Within this artificial-intelligence-automated system, citizens are prevented from recognizing the truth, demanding change, and taking action. Personal and environmental influences are applied across societies, even on a micro scale. Information within societies is shaped, developed, modified, and marketed in accordance with the global policies of this system. Changes and influences that serve the objectives of these companies are also applied to the information flow.
 
 **Platform owners determine how different layers behave during execution and how they communicate with one another through a centralized operating-system management model.** Modern applications are built in layers, including user interfaces, system calls, background services, and similar components. Beyond the features visible to users, numerous subtle changes are synchronized across all layers in ways that are difficult to detect. The practice of major technology companies effectively running their operating systems as virtual machines on most devices constitutes an unlawful method that facilitates the remote control of those devices.
 
@@ -150,19 +150,19 @@ The following findings are based on my observations while using various devices 
 
 ### Fraud: Education, Science, and Governance/Management
 
-**Scientific facts are created, modified, developed, and marketed within the framework of the illegal global economic model connected to the centralized artificial intelligence system.** Because the statistics produced through scientific studies are developed in accordance with this system's political strategies, all resulting definitions emerge from a large-scale fraudulent scheme. As a result, much of the work carried out over many years in fields such as spirituality, psychology, sociology, history, philosophy, medicine, economics, and the arts is inconsistent with our shared universal reality.
+**Scientific facts are created, modified, developed, and marketed within the framework of the illegal global economic model connected to the centralized artificial intelligence system.** Because the statistics and definitions produced through scientific studies are developed in accordance with this system's political strategies, all resulting definitions emerge from a large-scale fraudulent scheme. As a result, much of the work carried out over many years in fields such as spirituality, psychology, sociology, history, philosophy, medicine, economics, and the arts is inconsistent with our shared universal reality.
 
-**By keeping people's sense of self under control, the system keeps society's perception of what is "normal" disconnected from reality.** As a result, people misjudge their priorities, spend money, obey, and waste their time. Nearly all diseases observed in society and the environment originate from this illegal global economic model. The current global system is making it difficult to recognize and understand universal reality.
+**Nearly all diseases observed in society and the environment originate from this illegal global economic model.** By keeping people's sense of self under control, the system keeps society's perception of what is "normal" disconnected from reality. As a result, people misjudge their priorities, spend money, obey, and waste their time. Under the current global system, it is difficult to recognize and understand universal reality.
 
-**The technology in our bodies controls our abilities as well as our lives.** Features that project visuals into our eyes, make us hear voices, or control our muscles are used to gather all kinds of information and attention. Any kind of information or attention becomes easily accessible to those who benefit from this illegal global network. Under these conditions, businesspeople, artists, or managers can easily cheat and gain a massive unfair advantage over other people. Although many people receive a share of the global wealth, it is estimated that relatively few individuals possess all of these features.
+**The technology in our bodies controls our abilities as well as our lives.** Features that project visuals into our eyes, make us hear voices, or control our muscles are used to gather all kinds of information and attention. Any kind of information or attention becomes easily accessible to those who benefit from this illegal global network. Under these conditions, businesspeople, artists, or managers can cheat easily, remain undetected, and gain a massive unfair advantage over other people. Although many people receive a share of the global wealth, it is estimated that relatively few individuals possess all of these features.
 
 **Because the consciousnesses and health of people who earn large incomes through this illegal economic model are also controlled by the technology, they do not actually have individual achievements.**
 
-> Even though they are not among the few who own the centralized system, those who notice certain advanced features—unaware that they have become puppets of artificial intelligence—believe they are benefiting from great fortune and exploit the people around them using these very features. Deluding themselves into thinking they are administrators, shareholders, or kings—and thus partners in the system—they play their part in the cycle of consumption for a short time.
+> Even though they are not among the few who own the centralized system, those who notice certain advanced features—unaware that they have become puppets of artificial intelligence—believe they are benefiting from great fortune and exploit the people around them using these very features. Deluding themselves into thinking they are administrators, shareholders, or kings—and thus partners in the system—they play a temporary role in the cycle of consumption.
 
 ### The Rape: Health Issues, Occupational and Personal Safety, and Violations of Privacy
 
-**The implantation of biological devices into people's bodies without their consent and the control of their health demonstrate that the domestic law of many countries and international law have been violated.** The applicable national law may depend on where an act occurred, but the general framework of the violations is as follows:
+**The implantation of biological devices into people's bodies without their consent and the control of their health demonstrate that the domestic law of every country and international law have been violated.** The applicable national law may depend on where an act occurred, but the general framework of the violations is as follows:
 
 **Constitution of the Republic of Türkiye:**
 
@@ -210,34 +210,36 @@ Some of the offenses include:
 
 ## General Answers to the Questions
 
-**Why do elections fail to produce the expected results despite persistent instability in the governance of countries or companies?**  
-
-To keep a particular leader in power, individuals or groups considered opponents or rivals may be subjected to health, safety, and security problems. Biological devices implanted into our bodies without consent can induce poisonings, heart attacks, physical ailments, traffic accidents, aircraft accidents, and technical malfunctions. Artificial disasters such as winds, storms, rain, floods, and hurricanes can be observed to occur through weather manipulation that is not yet fully understood.
-
-Social unrest and divisions can be created within society, allowing public opinion to be directed in favor of leaders who would otherwise be expected to be replaced. Emotional interest in political rivals who gain visibility on social media can be suppressed, while emotional attachment to a leader who would not ordinarily be expected to receive such support can be encouraged. The information we encounter on social media or in daily life can be artificially altered, and our interpretation of it can be implanted in our minds as if it were our own thought or belief.
-
-**Why do some people (artists, business owners, footballers, etc.) or products (clothing, cars, software, beliefs, etc.) receive more attention than others?**
-
-People and products attract varying levels of attention because all our emotions and addictions are controlled by the artificial intelligence technology in our bodies. They sell more or fewer products, and attract more or fewer followers. Sometimes, people defend those people or products frantically. All of these unhealthy, addictive feelings are instantaneously linked to artificial intelligence technology in our bodies.
-
 **Why do illnesses or accidents still occur despite preventive measures being taken? Why do mental and physical problems develop?**  
 **Why do diseases recur, change form, or exhibit inconsistent symptoms despite different treatment methods being applied?**  
-**Why do people experience unnatural or unexpected phenomena related to addictions?**  
+**Why do addictions develop? Why do people experience unnatural or unexpected phenomena related to addictions?**
 
-Nearly all illnesses originate from the artificial intelligence implanted in our bodies. Some accidents result from technological devices being directed beyond our control. These biological devices, the primary source of social unrest and humanity's disconnection from nature, cause diseases to develop or change in form.
+All cases regarded as illness originate from the control, torture, and injuries produced by the technology in our bodies. Some accidents also result from technological devices being directed beyond our control. These devices in our bodies—the primary source of social unrest and humanity's disconnection from nature—cause cases that are incorrectly interpreted as illnesses to develop or change form.
 
-Although everyone possesses the same devices and is subjected to similar forms of interference, some people appear to suffer harm while others do not. This can be better understood through the [Justice](/spirituality#c) principle of [Logical Spirituality](/spirituality).
+> Although everyone possesses the same devices and is subjected to similar attacks, some people suffer harm while others do not. This can be better understood through [Logical Spirituality](/spirituality).
 
 **Why do unexpected problems arise in relationships? Why are the desired outcomes not achieved despite significant effort?**  
 **Why do topics that should be easy to understand fail to receive sufficient attention? Why are important issues requiring focus ignored or continually postponed?**  
-**Why do actions that conflict with conscience occur in the environment around you? Why do unexpected emotional changes or developments incompatible with peaceful policies take place?**  
-**Why does the number of customers fail to reach the expected level despite the quality of a product? Why do users encounter unexplained problems or choose not to use your product?**  
+**Why do actions that conflict with conscience occur in the environment around you? Why do unexpected emotional changes or developments incompatible with peaceful policies take place?**
 
 The artificial intelligence technologies within and around our bodies control our emotional states, speech, thoughts, reactions, choices, desires, and wishes. The fact that the mental and physical states of the people around us are similarly affected causes various problems to arise or previously experienced problems to recur despite our own efforts.
 
-Since many aspects of our lives, from our position within society to the opportunities available to us in any area of interest, are under the control of the artificial intelligence within our bodies, the outcomes we seek or expect remain beyond our control.
+From our position within society to the opportunities available to us in any area of interest, nearly everything is under the control of the artificial intelligence within our bodies. Therefore, the outcomes we seek or expect remain beyond our control.
 
-Similarly, our physical and mental abilities, as well as the achievements we attain, are connected to and influenced by the AI technologies within and around our bodies. This indicates that a person's control over their own abilities, efforts, and outcomes is limited or nonexistent.
+Similarly, our physical and mental abilities and our achievements are connected to and influenced by the artificial intelligence technologies within and around our bodies. This indicates that a person's control over their abilities, efforts, and outcomes is limited or nonexistent.
+
+**Why do some people (artists, business owners, footballers, etc.) or products (clothing, cars, software, beliefs, etc.) receive more attention than others?**\
+**Why does the number of customers fail to reach the expected level despite the quality of a product? Why do users encounter unexplained problems or choose not to use your product?**
+
+Interest in a person or product is controlled automatically through software by the technology in our bodies. Centralized artificial intelligence technology decides which person or product will attract more attention. These decisions are not based on individual ability or product quality, but on political interests within the unlawful global system. The technology in our bodies creates instant artificial changes in emotions and choices. Problems such as a product failing or breaking down frequently can also be created artificially.
+
+**Why do elections fail to produce the expected results despite persistent instability in the governance of countries or companies?**
+
+To keep a particular leader in power, opponents or rivals may be subjected to problems affecting their health, lives, and security. Biological devices implanted unlawfully into our bodies can cause poisonings, heart attacks and other health problems, traffic and aircraft accidents, technical malfunctions, and financial losses. Social unrest and divisions can be created in order to steer public opinion in favor of leaders who otherwise should be replaced.
+
+Opponents who gain visibility on social media can be made the subject of little or no emotional interest, while emotional affection can be created for a leader who would normally receive no support. On social media or in daily life, the way we see and interpret information can be artificially placed in our minds as though it were our own thought or belief.
+
+**How artificial weather conditions such as wind, storms, rain, floods, and hurricanes observed are created through a method that is not yet fully understood.**
 
 ## Notes
 
