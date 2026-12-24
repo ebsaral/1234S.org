@@ -4,9 +4,13 @@ Founded by [Emin Buğra Saral](https://0.1234S.org) to explain the world's most 
 
 ## Mission: The Root of New Politics
 
-Within the guidance of the realities in nature, we are fundamentally transforming politics that is the main source of every stress, disease and lack of opportunities.
+While exposing [The Criminal Case of Big Tech Companies](https://www.1234s.org/en/blog/the-criminal-case-of-big-tech-companies) to the public, we are fundamentally transforming politics that is the main source of every stress, disease and lack of opportunities.
 
 You can read our Action Plan at [www.1234S.org/mission](https://www.1234s.org/mission).
+
+## Join Us
+
+We believe that the best investment is the one made in humanity. We are excited to collaborate with like-minded individuals and/or organisations. If you are interested in sustainable and fair solutions that consider the well-being of every individual and society, please reach out to us at [https://www.1234s.org/en#team](https://www.1234s.org/en#team). Let's lead the Logical Spirituality movement together!
 
 ---
 
