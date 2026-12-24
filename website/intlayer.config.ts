@@ -54,6 +54,14 @@ const config: IntlayerConfig = {
         en: '/[locale]#mission',
         tr: '/[locale]#mission',
       },
+      '/[locale]/team': {
+        en: '/[locale]#team',
+        tr: '/[locale]#team',
+      },
+      '/[locale]/ekip': {
+        en: '/[locale]#team',
+        tr: '/[locale]#team',
+      },
       '/[locale]/philosophy': {
         en: '/[locale]/spirituality',
         tr: '/[locale]/maneviyat',

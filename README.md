@@ -10,7 +10,7 @@ You can read our Action Plan at [www.1234S.org/mission](https://www.1234s.org/mi
 
 ## Join Us
 
-We believe that the best investment is the one made in humanity. We are excited to collaborate with like-minded individuals and/or organisations. If you are interested in sustainable and fair solutions that consider the well-being of every individual and society, please reach out to us at [https://www.1234s.org/en#team](https://www.1234s.org/en#team). Let's lead the Logical Spirituality movement together!
+We believe that the best investment is the one made in humanity. We are excited to collaborate with like-minded individuals and/or organisations. If you are interested in sustainable and fair solutions that consider the well-being of every individual and society, please reach out to us at [https://www.1234s.org/team](https://www.1234s.org/team). Let's lead the Logical Spirituality movement together!
 
 ---
 

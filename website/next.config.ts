@@ -51,6 +51,16 @@ const nextConfig: NextConfig = {
         permanent: false,
       },
       {
+        source: '/team',
+        destination: '/en#team',
+        permanent: false,
+      },
+      {
+        source: '/ekip',
+        destination: '/tr#team',
+        permanent: false,
+      },
+      {
         source: '/join',
         destination: '/en#team',
         permanent: false,
