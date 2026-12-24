@@ -95,6 +95,7 @@ const Header = ({ postCount }) => {
     try {
       element = document.querySelector(href);
     } catch {
+      setIsMenuOpen(false);
       return;
     }
     if (element) {
