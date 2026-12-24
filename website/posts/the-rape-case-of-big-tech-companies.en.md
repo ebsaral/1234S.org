@@ -239,7 +239,7 @@ To keep a particular leader in power, opponents or rivals may be subjected to pr
 
 Opponents who gain visibility on social media can be made the subject of little or no emotional interest, while emotional affection can be created for a leader who would normally receive no support. On social media or in daily life, the way we see and interpret information can be artificially placed in our minds as though it were our own thought or belief.
 
-**How artificial weather conditions such as wind, storms, rain, floods, and hurricanes observed are created through a method that is not yet fully understood.**
+**🚨 Weather conditions such as wind, storms, rain, floods, and hurricanes observed are artificially created through a method that is not yet fully understood.**
 
 ## Notes
 

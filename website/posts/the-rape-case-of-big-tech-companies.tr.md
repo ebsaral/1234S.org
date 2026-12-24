@@ -237,7 +237,7 @@ Herhangi bir yöneticinin yönetimde kalması için muhalif veya rakip kesimleri
 
 Sosyal medyada görünür olmayı başaran rakiplere karşı duygusal ilgi oluşmaması sağlanabiliyor. Hiç ilgi görmemesi beklenen bir yöneticiye yönelik duygusal sevgi oluşturulabiliyor. Sosyal medyada veya günlük hayatta hangi bilgiyi nasıl göreceğimiz ve ne şekilde yorumlayacağımız, kendi düşüncemiz veya inancımızmış gibi yapay olarak zihnimize yerleştirilebiliyor.
 
-**Nasıl gerçekleştirildiği henüz tam olarak bilinmeyen bir biçimde rüzgâr, fırtına, yağmur, sel ve kasırga gibi yapay hava koşullarının oluşturulduğu gözlemlenebiliyor.**
+**🚨 Nasıl gerçekleştirildiği henüz tam olarak bilinmeyen bir biçimde rüzgâr, fırtına, yağmur, sel ve kasırga gibi yapay hava koşullarının oluşturulduğu gözlemlenebiliyor.**
  
 ## Notlar
 
