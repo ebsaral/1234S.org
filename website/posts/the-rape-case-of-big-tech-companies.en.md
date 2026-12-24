@@ -10,7 +10,7 @@ authorUrl: https://0.1234S.org
 order: 1
 published: true
 ---
-**⚠️ Warning: In this article, you are going to learn that cases currently interpreted as illness and accident in the current system are, in fact, cases of torture and injury caused by big tech companies.**
+**⚠️ Warning: In this article, you are going to learn that cases interpreted as illness and accident in the current system are, in fact, cases of torture and injury caused by big tech companies.**
 
 ---
 
