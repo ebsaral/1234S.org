@@ -26,8 +26,8 @@ const pageContent = {
         tr: '6 Kasım 2026 tarihinde, [Yargıtay](https://www.yargitay.gov.tr/)\'a ulaştırılması için [Kanun Yararına Bozma dilekçesi](/files/Complaints/2026-11-06-Yargitay-Kanun-Yararina-Bozma.pdf){target="_blank"} Türkiye Cumhuriyeti Adalet Bakanlığı\'na gönderildi.',
       }),
       t({
-        en: 'On November 30, 2026, [the complaint file 2026/38497](/files/Complaints/2026-11-30-38497-Ombudsmanlik.pdf){target="_blank"} (in Turkish) has been sent to the [Ombudsman Institution of the Republic of Türkiye](https://english.ombudsman.gov.tr/).',
-        tr: '30 Kasım 2026 tarihinde, [Türkiye Cumhuriyeti Kamu Denetçiliği Kurumu](https://www.ombudsman.gov.tr/)\'na [2026/38497 numaralı şikâyet dosyası](/files/Complaints/2026-11-30-38497-Ombudsmanlik.pdf){target="_blank"} gönderildi.',
+        en: 'On November 30, 2026, [the complaint file 2026/38497](/files/Complaints/2026-11-30-38497-Ombudsmanlik.pdf){target="_blank"} (in Turkish) has been sent to the [Ombudsman Institution of the Republic of Türkiye](https://english.ombudsman.gov.tr/). On December 23, 2026, [the given decision](/files/Complaints/2026-30163-ombudsmanlik-karari.pdf){target="_blank"} (in Turkish) states that the complaint will not be examined due to legal regulations.',
+        tr: '30 Kasım 2026 tarihinde, [Türkiye Cumhuriyeti Kamu Denetçiliği Kurumu](https://www.ombudsman.gov.tr/)\'na [2026/38497 numaralı şikâyet dosyası](/files/Complaints/2026-11-30-38497-Ombudsmanlik.pdf){target="_blank"} gönderildi. 23 Aralık 2026 tarihinde [verilen cevapta](/files/Complaints/2026-30163-ombudsmanlik-karari.pdf){target="_blank"}, yasal mevzuat gereği incelenmemesine karar verildi.',
       }),
       t({
         en: 'On December 12, 2026, [the complaint 178852714 (in Turkish)](/files/Complaints/2026-12-12-turkish-republic-emergency-case-report-178852714.txt){target="_blank"} has been sent to the [112 Emergency Call Center](https://ihbar.ng112.gov.tr/) of the General Directorate of Security.',
